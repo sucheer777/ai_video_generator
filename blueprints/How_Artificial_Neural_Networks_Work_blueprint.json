@@ -1,0 +1,276 @@
+{
+  "topic": "How Artificial Neural Networks Work",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "duration": 6,
+      "visual_elements": [
+        "circles",
+        "arrows",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "circle",
+          "color": "#4A90E2",
+          "radius": 0.2,
+          "position": "left",
+          "label": "Feature 1"
+        },
+        {
+          "type": "circle",
+          "color": "#4A90E2",
+          "radius": 0.2,
+          "position": "left",
+          "label": "Feature 2"
+        },
+        {
+          "type": "circle",
+          "color": "#4A90E2",
+          "radius": 0.2,
+          "position": "left",
+          "label": "Feature 3"
+        },
+        {
+          "type": "arrow",
+          "start": "circles",
+          "end": "next_layer",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "content": "Data begins at the input layer, where each neuron represents a feature.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in input feature neurons (circles) from left",
+        "Draw arrows pointing to the next layer",
+        "Display explanation text at bottom",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, hold, fade_out",
+      "asset_prompts": "Diagram with labeled input neurons connected by arrows to the next layer on dark background"
+    },
+    {
+      "scene_number": 2,
+      "duration": 6,
+      "visual_elements": [
+        "neuron_box",
+        "inputs",
+        "arrows",
+        "activation_function"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#F5A623",
+          "width": 1,
+          "height": 0.5,
+          "position": "center",
+          "label": "Neuron"
+        },
+        {
+          "type": "lines",
+          "from": "inputs",
+          "to": "neuron",
+          "color": "#FFFFFF",
+          "labels": [
+            "Input"
+          ]
+        },
+        {
+          "type": "text",
+          "content": "Neurons calculate a weighted sum of inputs and pass it through an activation function to generate signals.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        },
+        {
+          "type": "rectangle",
+          "color": "#F5A623",
+          "width": 0.5,
+          "height": 0.2,
+          "position": "right",
+          "label": "ReLU"
+        }
+      ],
+      "animation_instructions": [
+        "Zoom in on a neuron rectangle",
+        "Animate inputs with weighted lines coming in",
+        "Highlight summation area",
+        "Show activation function (ReLU) with passing signal",
+        "Display explanation text",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "6-12 seconds",
+      "transitions": "fade_in, hold, fade_out",
+      "asset_prompts": "Detailed neuron diagram with weights, summation, and ReLU activation on dark background"
+    },
+    {
+      "scene_number": 3,
+      "duration": 6,
+      "visual_elements": [
+        "layer_groups",
+        "arrows",
+        "label"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle_group",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "center",
+          "label": "Hidden Layer"
+        },
+        {
+          "type": "arrow",
+          "start": "hidden_layer",
+          "end": "next_hidden_layer",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "content": "Hidden layers transform data, capturing intricate patterns with multiple neurons and adjustable weights.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Expand to show multiple hidden layer groups with neurons",
+        "Animate arrows passing through each layer",
+        "Highlight the transformation process",
+        "Display explanatory text",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "12-18 seconds",
+      "transitions": "fade_in, hold, fade_out",
+      "asset_prompts": "Flowchart of multiple hidden layers with arrows indicating data flow on dark background"
+    },
+    {
+      "scene_number": 4,
+      "duration": 6,
+      "visual_elements": [
+        "output_neurons",
+        "arrows",
+        "output_label"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#F5A623",
+          "width": 1,
+          "height": 0.5,
+          "position": "center",
+          "label": "Output Neuron"
+        },
+        {
+          "type": "arrow",
+          "start": "hidden_layer",
+          "end": "output_neuron",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "text",
+          "content": "The output layer delivers the network's prediction, like a label or value.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        },
+        {
+          "type": "arrow",
+          "start": "output_neuron",
+          "end": "output_box",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "color": "#1a1a1a",
+          "width": 1.5,
+          "height": 0.75,
+          "position": "right",
+          "label": "Prediction Output"
+        }
+      ],
+      "animation_instructions": [
+        "Focus camera on output neuron",
+        "Animate arrow from last hidden layer to output neuron",
+        "Highlight output box",
+        "Display explanation text",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "18-24 seconds",
+      "transitions": "fade_in, hold, fade_out",
+      "asset_prompts": "Flowchart with output neurons leading to prediction box on dark background"
+    },
+    {
+      "scene_number": 5,
+      "duration": 6,
+      "visual_elements": [
+        "loop",
+        "error_sign",
+        "weights",
+        "arrows"
+      ],
+      "element_list": [
+        {
+          "type": "loop",
+          "start": "prediction_output",
+          "end": "training_process",
+          "color": "#F5A623"
+        },
+        {
+          "type": "arrow",
+          "start": "prediction_output",
+          "end": "error_sign",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "rectangle",
+          "color": "#F5A623",
+          "width": 1,
+          "height": 0.5,
+          "position": "bottom",
+          "label": "Error Calculation"
+        },
+        {
+          "type": "lines",
+          "start": "error_sign",
+          "end": "weights",
+          "color": "#FFFFFF",
+          "labels": [
+            "Backpropagation"
+          ]
+        },
+        {
+          "type": "text",
+          "content": "The network learns by adjusting weights through backpropagation, minimizing error between predicted and actual results.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Create loop back to training process",
+        "Animate error calculation sign",
+        "Show weights being adjusted",
+        "Display explanatory text",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "24-30 seconds",
+      "transitions": "fade_in, hold, fade_out",
+      "asset_prompts": "Diagram illustrating feedback loop of training with backpropagation and weights adjustment on dark background"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "topic": "how rocket works",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "center",
+          "label": "Rocket"
+        },
+        {
+          "type": "text",
+          "content": "Rocket Propulsion",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "text",
+          "content": "Action and Reaction",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        },
+        {
+          "type": "arrow",
+          "color": "#F5A623",
+          "direction": "down",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Show rocket rectangle in center with downward arrow",
+        "Display explanation text at bottom",
+        "Hold for 5 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-7 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Clean animation of a rocket showing propulsion"
+    },
+    {
+      "scene_number": 2,
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "center",
+          "label": "Thrust Force"
+        },
+        {
+          "type": "text",
+          "content": "Thrust Force",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "arrow",
+          "color": "#F5A623",
+          "direction": "up",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Show thrust force rectangle in center with upward arrow",
+        "Hold for 5 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "7-14 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Graphical representation of thrust force"
+    },
+    {
+      "scene_number": 3,
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "center",
+          "label": "Fuel Types"
+        },
+        {
+          "type": "text",
+          "content": "Types of Rocket Fuel",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "text",
+          "content": "Solid vs Liquid",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Show fuel types rectangle in center",
+        "Display comparison text at bottom",
+        "Hold for 5 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "14-21 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Comparison chart of solid vs liquid fuel"
+    },
+    {
+      "scene_number": 4,
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "center",
+          "label": "Aerodynamics"
+        },
+        {
+          "type": "text",
+          "content": "Aerodynamics",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "arrow",
+          "color": "#F5A623",
+          "direction": "flow",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Show aerodynamics rectangle in center with airflow arrows",
+        "Hold for 5 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "21-28 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Illustration of aerodynamic design"
+    },
+    {
+      "scene_number": 5,
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "center",
+          "label": "Multi-Stage"
+        },
+        {
+          "type": "text",
+          "content": "Multi-Stage Rockets",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "arrow",
+          "color": "#F5A623",
+          "direction": "up",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Show multi-stage rectangle in center with upward arrow",
+        "Hold for 5 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "28-35 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animation of multi-stage rocket dropping stages"
+    }
+  ]
+}

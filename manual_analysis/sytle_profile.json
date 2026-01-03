@@ -1,0 +1,56 @@
+{
+  "video_reference": {
+    "title": "How Web Sockets work | Deep Dive",
+    "url": "https://www.youtube.com/watch?v=G0_e02DdH7I",
+    "channel": "ByteMonk",
+    "duration": "10:21"
+  },
+  "style_classification": {
+    "primary": "2D explainer",
+    "secondary": "flowchart + arrow animations",
+    "tertiary": "infographic motion graphics"
+  },
+  "color_palette": {
+    "background": "#1a1a1a",
+    "client_color": "#4A90E2",
+    "server_color": "#F5A623",
+    "success_color": "#50C878",
+    "error_color": "#E74C3C",
+    "text_color": "#FFFFFF"
+  },
+  "visual_elements": [
+    "rectangular_boxes",
+    "directional_arrows",
+    "text_labels",
+    "code_blocks"
+  ],
+  "animation_settings": {
+    "entry_animation": "fade_in",
+    "transition_type": "smooth_fade",
+    "emphasis_method": "color_highlight",
+    "timing_per_concept": 5,
+    "transition_duration": 0.5
+  },
+  "typography": {
+    "header_font": "sans-serif",
+    "header_weight": "bold",
+    "header_size": 48,
+    "body_font": "sans-serif",
+    "body_size": 24,
+    "code_font": "monospace",
+    "code_size": 18
+  },
+  "layout": {
+    "primary_layout": "centered_symmetric",
+    "comparison_layout": "side_by_side",
+    "process_layout": "left_to_right",
+    "hierarchy": "top_down"
+  },
+  "design_principles": [
+    "minimalist",
+    "high_contrast",
+    "consistent_color_coding",
+    "progressive_disclosure",
+    "professional_pacing"
+  ]
+}

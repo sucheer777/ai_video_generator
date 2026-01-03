@@ -1,0 +1,21 @@
+{
+  "video_reference": {
+    "title": "How Web Sockets work | Deep Dive",
+    "url": "https://www.youtube.com/watch?v=G0_e02DdH7I",
+    "channel": "ByteMonk"
+  },
+  "style_classification": {
+    "primary": "2D explainer",
+    "secondary": "flowchart + arrow animations"
+  },
+  "color_palette": {
+    "background": "#1a1a1a",
+    "client_color": "#4A90E2",
+    "server_color": "#F5A623",
+    "text_color": "#FFFFFF"
+  },
+  "animation_settings": {
+    "entry_animation": "fade_in",
+    "timing_per_concept": 5
+  }
+}

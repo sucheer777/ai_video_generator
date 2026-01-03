@@ -1,0 +1,52 @@
+{
+  "topic": "how http works",
+  "total_duration": 35,
+  "detail_level": "basic",
+  "narration_script": "This video provides a basic overview of how HTTP works, including its purpose, request and response processes, methods, status codes, and security aspects.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "What is HTTP?",
+      "explanation": "HTTP stands for Hypertext Transfer Protocol. It is the foundation of data communication on the web, enabling the transfer of information between clients and servers.",
+      "voiceover_text": "HTTP, or Hypertext Transfer Protocol, is essential for transferring data on the internet.",
+      "duration": 7,
+      "visual_description": "An animation showing the HTTP acronym with arrows representing data flow."
+    },
+    {
+      "scene_number": 2,
+      "concept": "HTTP Request Process",
+      "explanation": "When you enter a URL in your browser, an HTTP request is sent to the corresponding server. This request includes methods like GET or POST to specify the action needed.",
+      "voiceover_text": "When you enter a URL, your browser sends an HTTP request to the server, using methods like GET or POST.",
+      "duration": 7,
+      "visual_description": "A graphic illustrating a browser sending a request to a server with a highlighted URL."
+    },
+    {
+      "scene_number": 3,
+      "concept": "HTTP Response",
+      "explanation": "After processing the request, the server sends back an HTTP response. This response contains the requested data and a status code indicating success or failure.",
+      "voiceover_text": "The server processes the request and sends back an HTTP response with the requested data and a status code.",
+      "duration": 7,
+      "visual_description": "An animation showing the server sending a response back to the browser with a status code."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Status Codes",
+      "explanation": "HTTP uses status codes to inform the client about the outcome of their request. For instance, a 200 status means success, while a 404 indicates that the page was not found.",
+      "voiceover_text": "Status codes like 200 for success or 404 for not found help communicate the result of the request.",
+      "duration": 7,
+      "visual_description": "A list of common HTTP status codes with brief descriptions appearing on screen."
+    },
+    {
+      "scene_number": 5,
+      "concept": "HTTP Security",
+      "explanation": "HTTP can be secured through HTTPS, which encrypts data to protect it from eavesdropping. This is crucial for online security, especially for sensitive information.",
+      "voiceover_text": "HTTPS secures HTTP by encrypting data, protecting it from eavesdropping and ensuring safer online transactions.",
+      "duration": 7,
+      "visual_description": "A padlock icon overlaying a webpage illustrating secure connections."
+    }
+  ],
+  "config": {
+    "length": "short",
+    "name": "Short & Fast"
+  }
+}

@@ -2,6 +2,7 @@ import json
 import os
 import g4f
 
+
 def load_style_profile():
     """Load the manual style analysis from PART A"""
     try:
@@ -59,6 +60,8 @@ Create a detailed animation blueprint. Return ONLY valid JSON in this format:
   "storyboard": [
     {{
       "scene_number": 1,
+      "concept": "Main concept or title for this scene",
+      "narration": "Detailed explanation text for this scene from the script",
       "duration": 5,
       "visual_elements": ["rectangle", "text", "arrow"],
       "element_list": [
@@ -91,8 +94,11 @@ Create a detailed animation blueprint. Return ONLY valid JSON in this format:
 }}
 
 Rules:
+- CRITICAL: Each scene MUST include "concept" and "narration" fields extracted from the script
+- The "concept" field should be the main idea/title of the scene from script
+- The "narration" field should be the detailed explanation text from script (at least 50 words)
 - Use EXACT colors from style_profile
-- Each scene matches script scenes
+- Each scene matches script scenes in order
 - Include position (left/center/right/top/bottom)
 - Animation instructions should be step-by-step
 - Keep it simple: rectangles, arrows, text only
@@ -123,6 +129,24 @@ Rules:
         
         # Parse JSON
         blueprint_json = json.loads(cleaned_response)
+        
+        # Verify that concept and narration fields exist in scenes
+        for i, scene in enumerate(blueprint_json.get('storyboard', [])):
+            if 'concept' not in scene:
+                # Try to extract from script if missing
+                script_scenes = script_json.get('scenes', [])
+                if i < len(script_scenes):
+                    scene['concept'] = script_scenes[i].get('concept', f'Scene {i+1}')
+                else:
+                    scene['concept'] = f'Scene {i+1}'
+            
+            if 'narration' not in scene:
+                # Try to extract from script if missing
+                script_scenes = script_json.get('scenes', [])
+                if i < len(script_scenes):
+                    scene['narration'] = script_scenes[i].get('narration', '')
+                else:
+                    scene['narration'] = ''
         
         # Create blueprints directory
         os.makedirs('blueprints', exist_ok=True)
@@ -171,6 +195,8 @@ def display_blueprint(blueprint_json):
     
     for scene in blueprint_json['storyboard']:
         print(f"Scene {scene['scene_number']} ({scene['timing']})")
+        print(f"  Concept: {scene.get('concept', 'N/A')}")
+        print(f"  Narration: {scene.get('narration', 'N/A')[:60]}...")
         print(f"  Visual Elements: {', '.join(scene['visual_elements'])}")
         print(f"  Element Details:")
         
@@ -180,7 +206,7 @@ def display_blueprint(blueprint_json):
             elif elem['type'] == 'arrow':
                 print(f"    - Arrow: {elem.get('from_pos', '?')} → {elem.get('to_pos', '?')} ({elem['color']})")
             elif elem['type'] == 'text':
-                print(f"    - Text: '{elem['content']}' at {elem['position']}")
+                print(f"    - Text: '{elem['content'][:40]}...' at {elem['position']}")
         
         print(f"  Animation Steps:")
         for i, step in enumerate(scene['animation_instructions'], 1):

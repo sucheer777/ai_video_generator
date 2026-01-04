@@ -3,7 +3,7 @@ import json
 import os
 import re
 
-config.quality = "low_quality"
+config.quality = "medium_quality"
 config.preview = False
 
 class UniversalGeneratedScene(Scene):
@@ -17,335 +17,401 @@ class UniversalGeneratedScene(Scene):
     def construct(self):
         self.camera.background_color = "#1a1a1a"
         
-        # Detect topic and use appropriate visualization
-        topic_lower = self.topic.lower()
-        
-        if any(word in topic_lower for word in ['cnn', 'convolutional']):
-            self.render_cnn_animation()
-        elif any(word in topic_lower for word in ['rocket', 'space', 'propulsion']):
-            self.render_rocket_animation()
-        elif any(word in topic_lower for word in ['http', 'protocol', 'dns', 'tcp']):
-            self.render_protocol_animation()
-        elif any(word in topic_lower for word in ['neural network', 'deep learning']):
-            self.render_neural_network_animation()
-        elif any(word in topic_lower for word in ['gear', 'mechanical']):
-            self.render_mechanical_animation()
-        else:
-            self.render_generic_animation()
+        # Use generic for ALL topics
+        self.render_generic_animation()
     
     # ==========================================
-    # CNN VISUALIZATION
-    # ==========================================
-    
-    def render_cnn_animation(self):
-        """CNN-specific visualization"""
-        
-        # Title
-        title = Text("Convolutional Neural Networks", font_size=32, color=WHITE)
-        self.play(Write(title))
-        self.wait(1)
-        self.play(FadeOut(title))
-        
-        # Scene 1: Input Image Grid
-        grid = VGroup(*[
-            Square(side_length=0.3, color=BLUE, fill_opacity=0.5).shift(RIGHT * j * 0.3 + UP * i * 0.3)
-            for i in range(5) for j in range(5)
-        ]).shift(LEFT * 3)
-        
-        label1 = Text("Input Image", font_size=20, color=YELLOW).next_to(grid, UP)
-        self.play(FadeIn(grid), Write(label1))
-        self.wait(2)
-        
-        # Scene 2: Convolutional Filter
-        filter_box = Square(side_length=0.9, color=YELLOW, stroke_width=4)
-        filter_box.move_to(grid[0])
-        
-        filter_label = Text("Filter", font_size=18, color=YELLOW).next_to(filter_box, DOWN)
-        self.play(Create(filter_box), Write(filter_label))
-        
-        # Slide filter
-        for _ in range(3):
-            self.play(filter_box.animate.shift(RIGHT * 0.3), run_time=0.3)
-        
-        self.wait(1)
-        self.play(FadeOut(filter_box), FadeOut(filter_label))
-        
-        # Scene 3: Feature Maps
-        feature_maps = VGroup(*[
-            Rectangle(height=1.2, width=1.2, color=GREEN, fill_opacity=0.4).shift(RIGHT * i * 1.5)
-            for i in range(3)
-        ]).shift(RIGHT * 1)
-        
-        label2 = Text("Feature Maps", font_size=20, color=YELLOW).next_to(feature_maps, UP)
-        
-        self.play(FadeOut(grid), FadeOut(label1))
-        self.play(FadeIn(feature_maps), Write(label2))
-        self.wait(2)
-        self.play(FadeOut(feature_maps), FadeOut(label2))
-        
-        # Scene 4: Neural Network Layers
-        layers = VGroup()
-        for i in range(4):
-            layer = Rectangle(height=2, width=1, color=BLUE, fill_opacity=0.2 + i*0.15)
-            layer.shift(RIGHT * i * 1.5 - LEFT * 2.5)
-            layers.add(layer)
-        
-        label3 = Text("Deep Layers", font_size=20, color=YELLOW).to_edge(UP)
-        self.play(FadeIn(layers), Write(label3))
-        self.wait(2)
-        self.play(FadeOut(layers), FadeOut(label3))
-        
-        # Summary
-        summary = Text("CNNs Extract Visual Features", font_size=24, color=WHITE)
-        self.play(Write(summary))
-        self.wait(2)
-        self.play(FadeOut(summary))
-    
-    # ==========================================
-    # ROCKET VISUALIZATION
-    # ==========================================
-    
-    def render_rocket_animation(self):
-        """Rocket-specific visualization"""
-        
-        # Title
-        title = Text("How Rockets Work", font_size=36, color=WHITE)
-        self.play(Write(title))
-        self.wait(1)
-        self.play(FadeOut(title))
-        
-        # Scene 1: Rocket structure
-        body = Rectangle(height=2.5, width=0.6, color=WHITE, fill_opacity=0.9)
-        nose = Triangle(color=RED, fill_opacity=0.9).scale(0.4).rotate(PI)
-        nose.next_to(body, UP, buff=0)
-        
-        fin1 = Triangle(color=BLUE, fill_opacity=0.8).scale(0.25).rotate(-PI/2)
-        fin1.next_to(body, DOWN + LEFT, buff=0)
-        fin2 = fin1.copy().next_to(body, DOWN + RIGHT, buff=0)
-        
-        rocket = VGroup(body, nose, fin1, fin2).shift(DOWN * 2)
-        
-        label1 = Text("Rocket Structure", font_size=22, color=YELLOW).to_edge(UP)
-        self.play(FadeIn(rocket), Write(label1))
-        self.wait(2)
-        self.play(FadeOut(label1))
-        
-        # Scene 2: Fuel combustion
-        flame = Triangle(color=ORANGE, fill_opacity=0.8).scale(0.6)
-        flame.next_to(body, DOWN, buff=0)
-        
-        label2 = Text("Fuel Combustion", font_size=22, color=YELLOW).to_edge(UP)
-        self.play(FadeIn(flame), Write(label2))
-        self.wait(2)
-        self.play(FadeOut(label2))
-        
-        # Scene 3: Launch
-        label3 = Text("Thrust & Liftoff", font_size=22, color=YELLOW).to_edge(UP)
-        self.play(Write(label3))
-        self.play(
-            rocket.animate.shift(UP * 5),
-            flame.animate.shift(UP * 5),
-            run_time=2
-        )
-        self.wait(1)
-        self.play(FadeOut(VGroup(rocket, flame, label3)))
-        
-        # Summary
-        summary = Text("Rockets Use Controlled Explosions", font_size=22, color=WHITE)
-        self.play(Write(summary))
-        self.wait(2)
-        self.play(FadeOut(summary))
-    
-    # ==========================================
-    # PROTOCOL VISUALIZATION
-    # ==========================================
-    
-    def render_protocol_animation(self):
-        """HTTP/Protocol visualization"""
-        
-        # Title
-        title = Text(self.topic, font_size=36, color=WHITE)
-        self.play(Write(title))
-        self.wait(1)
-        self.play(FadeOut(title))
-        
-        # Scene 1: Client and Server
-        client = Rectangle(height=1.5, width=2, color=BLUE, fill_opacity=0.4).shift(LEFT * 4)
-        client_label = Text("Client", font_size=20).move_to(client)
-        
-        server = Rectangle(height=1.5, width=2, color=ORANGE, fill_opacity=0.4).shift(RIGHT * 4)
-        server_label = Text("Server", font_size=20).move_to(server)
-        
-        label1 = Text("Client-Server Model", font_size=22, color=YELLOW).to_edge(UP)
-        self.play(
-            FadeIn(client), Write(client_label),
-            FadeIn(server), Write(server_label),
-            Write(label1)
-        )
-        self.wait(2)
-        self.play(FadeOut(label1))
-        
-        # Scene 2: Request
-        request = Arrow(client.get_right(), server.get_left(), color=YELLOW, buff=0.1)
-        req_label = Text("HTTP Request", font_size=18, color=YELLOW).next_to(request, UP)
-        
-        label2 = Text("Sending Request", font_size=22, color=YELLOW).to_edge(UP)
-        self.play(Create(request), Write(req_label), Write(label2))
-        self.wait(2)
-        self.play(FadeOut(label2))
-        
-        # Scene 3: Response
-        response = Arrow(server.get_left(), client.get_right(), color=GREEN, buff=0.1)
-        res_label = Text("HTTP Response", font_size=18, color=GREEN).next_to(response, DOWN)
-        
-        label3 = Text("Receiving Response", font_size=22, color=YELLOW).to_edge(UP)
-        self.play(Create(response), Write(res_label), Write(label3))
-        self.wait(2)
-        
-        self.play(FadeOut(VGroup(client, client_label, server, server_label, 
-                                 request, req_label, response, res_label, label3)))
-        
-        # Summary
-        summary = Text("Request-Response Communication", font_size=24, color=WHITE)
-        self.play(Write(summary))
-        self.wait(2)
-        self.play(FadeOut(summary))
-    
-    # ==========================================
-    # NEURAL NETWORK VISUALIZATION
-    # ==========================================
-    
-    def render_neural_network_animation(self):
-        """Neural network visualization"""
-        
-        # Title
-        title = Text("Neural Networks", font_size=36, color=WHITE)
-        self.play(Write(title))
-        self.wait(1)
-        self.play(FadeOut(title))
-        
-        # Input layer
-        input_layer = VGroup(*[
-            Circle(radius=0.3, color=BLUE, fill_opacity=0.8).shift(LEFT * 4 + UP * i)
-            for i in [-1, 0, 1]
-        ])
-        
-        label1 = Text("Input Layer", font_size=20, color=YELLOW).shift(LEFT * 4 + DOWN * 2)
-        self.play(FadeIn(input_layer), Write(label1))
-        self.wait(1)
-        
-        # Hidden layer
-        hidden_layer = VGroup(*[
-            Circle(radius=0.3, color=ORANGE, fill_opacity=0.8).shift(UP * i * 1.2)
-            for i in [-1.5, -0.5, 0.5, 1.5]
-        ])
-        
-        label2 = Text("Hidden Layer", font_size=20, color=YELLOW).shift(DOWN * 2.5)
-        self.play(FadeIn(hidden_layer), Write(label2))
-        self.wait(1)
-        
-        # Output layer
-        output_layer = VGroup(*[
-            Circle(radius=0.3, color=GREEN, fill_opacity=0.8).shift(RIGHT * 4 + UP * i)
-            for i in [-0.5, 0.5]
-        ])
-        
-        label3 = Text("Output Layer", font_size=20, color=YELLOW).shift(RIGHT * 4 + DOWN * 2)
-        self.play(FadeIn(output_layer), Write(label3))
-        self.wait(2)
-        
-        self.play(FadeOut(VGroup(input_layer, hidden_layer, output_layer, label1, label2, label3)))
-        
-        # Summary
-        summary = Text("Networks Learn from Data", font_size=28, color=WHITE)
-        self.play(Write(summary))
-        self.wait(2)
-        self.play(FadeOut(summary))
-    
-    # ==========================================
-    # MECHANICAL VISUALIZATION
-    # ==========================================
-    
-    def render_mechanical_animation(self):
-        """Gears/mechanical visualization"""
-        
-        # Title
-        title = Text(self.topic, font_size=36, color=WHITE)
-        self.play(Write(title))
-        self.wait(1)
-        self.play(FadeOut(title))
-        
-        # Two gears
-        gear1 = self.create_gear(radius=1.2, color=BLUE).shift(LEFT * 2.5)
-        gear2 = self.create_gear(radius=1.2, color=ORANGE).shift(RIGHT * 2.5)
-        
-        label = Text("Mechanical Gears", font_size=24, color=YELLOW).to_edge(UP)
-        self.play(FadeIn(gear1), FadeIn(gear2), Write(label))
-        self.wait(1)
-        
-        # Rotate gears
-        self.play(
-            Rotate(gear1, angle=PI, about_point=gear1.get_center()),
-            Rotate(gear2, angle=-PI, about_point=gear2.get_center()),
-            run_time=2
-        )
-        self.wait(1)
-        
-        self.play(FadeOut(VGroup(gear1, gear2, label)))
-        
-        # Summary
-        summary = Text("Gears Transfer Motion & Force", font_size=26, color=WHITE)
-        self.play(Write(summary))
-        self.wait(2)
-        self.play(FadeOut(summary))
-    
-    def create_gear(self, radius=1, color=BLUE):
-        """Create simple gear"""
-        circle = Circle(radius=radius*0.6, color=color, fill_opacity=0.6, stroke_width=2)
-        teeth = VGroup(*[
-            Rectangle(height=0.3, width=0.2, color=color, fill_opacity=0.9)
-            .move_to(circle.get_center() + np.array([radius * np.cos(i * TAU / 8), radius * np.sin(i * TAU / 8), 0]))
-            .rotate(i * TAU / 8, about_point=circle.get_center())
-            for i in range(8)
-        ])
-        center = Circle(radius=radius*0.2, color=WHITE, fill_opacity=1).move_to(circle)
-        return VGroup(circle, teeth, center)
-    
-    # ==========================================
-    # GENERIC VISUALIZATION
+    # GENERIC VISUALIZATION (SMART)
     # ==========================================
     
     def render_generic_animation(self):
-        """Generic visualization for unknown topics"""
+        """Smart generic visualization that reads actual content"""
         
         # Title
-        title = Text(self.topic, font_size=32, color=WHITE)
+        title = Text(self.topic[:40], font_size=28, color=WHITE)
         self.play(Write(title))
-        self.wait(1)
+        self.wait(1.8)
         self.play(FadeOut(title))
         
-        # Process blueprint scenes
+        # Process each scene intelligently
         for i, scene_data in enumerate(self.blueprint.get('storyboard', [])[:6]):
-            concept = scene_data.get('concept', f'Concept {i+1}')
+            # Store current scene for access in render methods
+            self.current_scene_data = scene_data
             
-            # Show concept
-            concept_text = Text(concept[:35], font_size=24, color=YELLOW).to_edge(UP)
+            # Get text from element_list
+            text_content = ""
+            for element in scene_data.get('element_list', []):
+                if element.get('type') == 'text':
+                    text_content = element.get('content', '')
+                    break
             
-            # Simple visual
-            shape = Circle(radius=1.5, color=BLUE, fill_opacity=0.4)
-            label = Text(str(i+1), font_size=48, color=WHITE).move_to(shape)
+            concept = scene_data.get('concept', text_content if text_content else f"Scene {i+1}")
+            narration = scene_data.get('narration', text_content)
             
-            self.play(Write(concept_text), FadeIn(VGroup(shape, label)))
-            self.wait(1.5)
-            self.play(FadeOut(VGroup(concept_text, shape, label)))
+            # Analyze concept to choose visualization
+            concept_lower = (concept + ' ' + narration).lower()
+            
+            # Smart detection
+            if any(word in concept_lower for word in ['flow', 'process', 'step', 'first', 'then', 'finally', 'handshake', 'connection', 'request', 'response']):
+                self.render_process_scene(concept, narration)
+            elif any(word in concept_lower for word in ['architecture', 'layer', 'component', 'structure', 'stack']):
+                self.render_architecture_scene(concept, narration)
+            elif any(word in concept_lower for word in ['difference', 'vs', 'compare', 'between', 'unlike']):
+                self.render_comparison_scene(concept, narration)
+            elif any(word in concept_lower for word in ['how', 'works', 'mechanism', 'internal', 'inside']):
+                self.render_mechanism_scene(concept, narration)
+            elif any(word in concept_lower for word in ['benefit', 'advantage', 'feature', 'why', 'important', 'use case']):
+                self.render_benefits_scene(concept, narration)
+            else:
+                self.render_concept_scene(concept, narration)
         
         # Summary
-        summary = Text("Key Concepts Explained", font_size=28, color=WHITE)
+        summary = Text("Key Concepts Covered", font_size=26, color=WHITE)
         self.play(Write(summary))
         self.wait(2)
         self.play(FadeOut(summary))
+    
+    # ==========================================
+    # SMART SCENE RENDERERS
+    # ==========================================
+    
+    def render_process_scene(self, concept, narration):
+        """Flowchart with actual content and arrows"""
+        
+        # Get scene data
+        scene_data = self.current_scene_data
+        
+        # Extract labels from blueprint
+        labels = []
+        for element in scene_data.get('element_list', []):
+            label = element.get('label', '')
+            if label and len(label) > 1 and element.get('type') in ['rectangle', 'circle']:
+                labels.append(label)
+        
+        # Get text content
+        text_content = ""
+        for element in scene_data.get('element_list', []):
+            if element.get('type') == 'text':
+                text_content = element.get('content', '')
+                break
+        
+        # Fallback: extract from narration
+        if not labels:
+            words = [w.strip('.,!?:') for w in narration.split() if len(w) > 3]
+            labels = [w.capitalize() for w in words[:4] if w.capitalize() not in ['This', 'That', 'With', 'From']]
+        
+        if len(labels) < 2:
+            labels = ["Start", "Process", "End"]
+        
+        print(f"   📌 Rendering flow: {labels}")
+        
+        # Title from text content
+        title = Text(text_content[:60] if text_content else concept[:45], font_size=16, color=YELLOW).to_edge(UP, buff=0.3)
+        self.play(Write(title, run_time=0.4))
+        
+        # Create flowchart boxes
+        boxes = []
+        arrows = []
+        num = min(len(labels), 4)
+        
+        if num <= 2:
+            # Horizontal layout for 2 items
+            spacing = 4
+            start_x = -2
+            for i, label in enumerate(labels[:2]):
+                box = RoundedRectangle(
+                    corner_radius=0.2, width=2.5, height=1.5,
+                    color=BLUE, fill_opacity=0.3, stroke_width=4
+                )
+                box.shift(RIGHT * (start_x + i * spacing))
+                text = Text(label[:20], font_size=15, color=WHITE).move_to(box)
+                boxes.append(VGroup(box, text))
+                
+                if i == 0:
+                    arrow = Arrow(box.get_right(), box.get_right() + RIGHT * 1.5, 
+                                color=YELLOW, stroke_width=5, buff=0.1)
+                    arrows.append(arrow)
+        
+        elif num == 3:
+            # Triangle layout
+            positions = [UP * 1.5, DOWN * 1.5 + LEFT * 2, DOWN * 1.5 + RIGHT * 2]
+            for i, (label, pos) in enumerate(zip(labels[:3], positions)):
+                box = RoundedRectangle(
+                    corner_radius=0.2, width=2, height=1.2,
+                    color=BLUE, fill_opacity=0.3, stroke_width=4
+                )
+                box.shift(pos)
+                text = Text(label[:18], font_size=14, color=WHITE).move_to(box)
+                boxes.append(VGroup(box, text))
+                
+                if i < 2:
+                    next_box = boxes[i].submobjects[0]
+                    if i == 0:
+                        arrow = Arrow(next_box.get_bottom(), positions[1] + UP * 0.6,
+                                    color=YELLOW, stroke_width=4, buff=0.1)
+                    else:
+                        arrow = Arrow(boxes[1].submobjects[0].get_right(), positions[2] + LEFT * 1,
+                                    color=YELLOW, stroke_width=4, buff=0.1)
+                    arrows.append(arrow)
+        
+        else:
+            # Horizontal flow for 4+
+            spacing = 2.0
+            start_x = -(num - 1) * spacing / 2
+            for i, label in enumerate(labels[:num]):
+                box = RoundedRectangle(
+                    corner_radius=0.15, width=1.7, height=1,
+                    color=BLUE, fill_opacity=0.3, stroke_width=3
+                )
+                box.shift(RIGHT * (start_x + i * spacing))
+                text = Text(label[:15], font_size=13, color=WHITE).move_to(box)
+                boxes.append(VGroup(box, text))
+                
+                if i < num - 1:
+                    arrow = Arrow(
+                        box.get_right(), box.get_right() + RIGHT * 0.3,
+                        color=YELLOW, stroke_width=4, buff=0.1
+                    )
+                    arrows.append(arrow)
+        
+        # Animate
+        for i, box in enumerate(boxes):
+            self.play(FadeIn(box, scale=0.9), run_time=0.25)
+            if i < len(arrows):
+                self.play(Create(arrows[i]), run_time=0.2)
+        
+        self.wait(1.8)
+        self.play(*[FadeOut(b) for b in boxes], *[FadeOut(a) for a in arrows], FadeOut(title), run_time=0.3)
+    
+    def render_architecture_scene(self, concept, narration):
+        """Layered architecture"""
+        scene_data = self.current_scene_data
+        
+        # Extract labels
+        labels = []
+        for element in scene_data.get('element_list', []):
+            label = element.get('label', '')
+            if label and len(label) > 1:
+                labels.append(label)
+        
+        if len(labels) < 3:
+            labels = ["Layer 1", "Layer 2", "Layer 3"]
+        
+        # Get text
+        text_content = ""
+        for element in scene_data.get('element_list', []):
+            if element.get('type') == 'text':
+                text_content = element.get('content', '')
+                break
+        
+        print(f"   📌 Rendering architecture: {labels[:3]}")
+        
+        title = Text(text_content[:60] if text_content else concept[:45], font_size=16, color=YELLOW).to_edge(UP, buff=0.3)
+        self.play(Write(title, run_time=0.4))
+        
+        blocks = []
+        for i, comp in enumerate(labels[:3]):
+            block = RoundedRectangle(
+                corner_radius=0.1, width=5, height=0.9,
+                color=BLUE, fill_opacity=0.2 + i * 0.15, stroke_width=3
+            )
+            block.shift(UP * (1.2 - i * 1.2))
+            label = Text(comp[:25], font_size=15, color=WHITE).move_to(block)
+            blocks.append(VGroup(block, label))
+        
+        for block in blocks:
+            self.play(FadeIn(block, shift=DOWN * 0.2), run_time=0.5)
+        
+        self.wait(1.8)
+        self.play(*[FadeOut(b) for b in blocks], FadeOut(title), run_time=0.5)
+    
+    def render_comparison_scene(self, concept, narration):
+        """Side-by-side comparison"""
+        scene_data = self.current_scene_data
+        
+        # Extract labels
+        labels = []
+        for element in scene_data.get('element_list', []):
+            label = element.get('label', '')
+            if label and len(label) > 1:
+                labels.append(label)
+        
+        left_text = labels[0] if len(labels) > 0 else "Option A"
+        right_text = labels[1] if len(labels) > 1 else "Option B"
+        
+        # Get text
+        text_content = ""
+        for element in scene_data.get('element_list', []):
+            if element.get('type') == 'text':
+                text_content = element.get('content', '')
+                break
+        
+        print(f"   📌 Rendering comparison: {left_text} vs {right_text}")
+        
+        title = Text(text_content[:60] if text_content else concept[:45], font_size=16, color=YELLOW).to_edge(UP, buff=0.3)
+        self.play(Write(title, run_time=0.4))
+        
+        left = RoundedRectangle(corner_radius=0.15, width=2.5, height=2, color=BLUE, fill_opacity=0.3, stroke_width=3).shift(LEFT * 3)
+        left_label = Text(left_text[:20], font_size=16, color=WHITE).move_to(left)
+        
+        right = RoundedRectangle(corner_radius=0.15, width=2.5, height=2, color=RED, fill_opacity=0.3, stroke_width=3).shift(RIGHT * 3)
+        right_label = Text(right_text[:20], font_size=16, color=WHITE).move_to(right)
+        
+        vs = Text("VS", font_size=26, color=YELLOW, weight=BOLD)
+        
+        self.play(FadeIn(VGroup(left, left_label)), run_time=0.3)
+        self.play(Write(vs), run_time=0.2)
+        self.play(FadeIn(VGroup(right, right_label)), run_time=0.3)
+        self.wait(1.8)
+        self.play(FadeOut(VGroup(left, left_label, right, right_label, vs, title)), run_time=0.3)
+    
+    def render_mechanism_scene(self, concept, narration):
+        """How it works internally"""
+        scene_data = self.current_scene_data
+        
+        # Extract labels
+        labels = []
+        for element in scene_data.get('element_list', []):
+            label = element.get('label', '')
+            if label and len(label) > 1:
+                labels.append(label)
+        
+        center_text = labels[0][:20] if labels else "Core"
+        
+        # Get text
+        text_content = ""
+        for element in scene_data.get('element_list', []):
+            if element.get('type') == 'text':
+                text_content = element.get('content', '')
+                break
+        
+        print(f"   📌 Rendering mechanism: {center_text}")
+        
+        title = Text(text_content[:60] if text_content else concept[:45], font_size=16, color=YELLOW).to_edge(UP, buff=0.3)
+        self.play(Write(title, run_time=0.4))
+        
+        center = RoundedRectangle(corner_radius=0.2, width=3, height=2, color=BLUE, fill_opacity=0.3, stroke_width=3)
+        label = Text(center_text, font_size=16, color=WHITE).move_to(center)
+        
+        self.play(FadeIn(VGroup(center, label), scale=0.8), run_time=0.4)
+        
+        input_arrow = Arrow(LEFT * 5, center.get_left(), color=GREEN, stroke_width=4, buff=0.1)
+        input_label = Text("Input", font_size=13, color=GREEN).next_to(input_arrow, UP, buff=0.1)
+        
+        output_arrow = Arrow(center.get_right(), RIGHT * 5, color=YELLOW, stroke_width=4, buff=0.1)
+        output_label = Text("Output", font_size=13, color=YELLOW).next_to(output_arrow, UP, buff=0.1)
+        
+        self.play(Create(input_arrow), Write(input_label), run_time=0.25)
+        self.play(Create(output_arrow), Write(output_label), run_time=0.25)
+        self.wait(1.8)
+        self.play(FadeOut(VGroup(center, label, input_arrow, input_label, output_arrow, output_label, title)), run_time=0.3)
+    
+    def render_benefits_scene(self, concept, narration):
+        """Benefits/features list"""
+        scene_data = self.current_scene_data
+        
+        # Extract labels
+        labels = []
+        for element in scene_data.get('element_list', []):
+            label = element.get('label', '')
+            if label and len(label) > 1:
+                labels.append(label)
+        
+        # Get text
+        text_content = ""
+        for element in scene_data.get('element_list', []):
+            if element.get('type') == 'text':
+                text_content = element.get('content', '')
+                break
+        
+        # Use labels or extract from narration
+        if not labels:
+            sentences = narration.split('.')[:3]
+            labels = []
+            for sent in sentences:
+                words = sent.strip().split()[:5]
+                if words:
+                    labels.append(' '.join(words))
+        
+        if not labels:
+            labels = ["Feature 1", "Feature 2", "Feature 3"]
+        
+        print(f"   📌 Rendering benefits: {len(labels)} items")
+        
+        title = Text(text_content[:60] if text_content else concept[:45], font_size=16, color=YELLOW).to_edge(UP, buff=0.3)
+        self.play(Write(title, run_time=0.4))
+        
+        bullets = VGroup()
+        for i, point in enumerate(labels[:4]):
+            bullet = Text(f"• {point[:35]}", font_size=15, color=WHITE)
+            bullet.shift(UP * (1.2 - i * 0.8))
+            bullets.add(bullet)
+        
+        for bullet in bullets:
+            self.play(Write(bullet), run_time=0.3)
+        
+        self.wait(1.8)
+        self.play(FadeOut(bullets), FadeOut(title), run_time=0.3)
+    
+    def render_concept_scene(self, concept, narration):
+        """Show actual text content in card"""
+        
+        scene_data = self.current_scene_data
+        
+        # Get text from blueprint
+        text_content = ""
+        for element in scene_data.get('element_list', []):
+            if element.get('type') == 'text':
+                text_content = element.get('content', '')
+                break
+        
+        # Use narration if no text
+        display_text = text_content if text_content else narration
+        
+        # Get labels for bullet points
+        labels = []
+        for element in scene_data.get('element_list', []):
+            label = element.get('label', '')
+            if label and len(label) > 1:
+                labels.append(label)
+        
+        print(f"   📌 Rendering concept: {concept[:30]}")
+        
+        # Title
+        title = Text(concept[:50], font_size=18, color=YELLOW).to_edge(UP, buff=0.3)
+        self.play(Write(title, run_time=0.4))
+        
+        if labels and len(labels) >= 2:
+            # Show as list
+            bullets = VGroup()
+            for i, label in enumerate(labels[:4]):
+                bullet = Text(f"• {label[:30]}", font_size=15, color=WHITE)
+                bullet.shift(UP * (1.2 - i * 0.8))
+                bullets.add(bullet)
+            
+            for bullet in bullets:
+                self.play(Write(bullet), run_time=0.5)
+            
+            self.wait(1.8)
+            self.play(FadeOut(bullets), FadeOut(title), run_time=0.5)
+        
+        else:
+            # Show as card
+            box = RoundedRectangle(corner_radius=0.2, width=6.5, height=2.5, 
+                                   color=BLUE, fill_opacity=0.2, stroke_width=3)
+            
+            desc = Text(display_text[:100], font_size=14, color=WHITE)
+            desc.move_to(box)
+            desc.set_width(min(desc.width, 6))
+            
+            self.play(FadeIn(box), Write(desc), run_time=0.5)
+            self.wait(1.8)
+            self.play(FadeOut(VGroup(title, box, desc)), run_time=0.5)
 
 
+# ==========================================
+# VIDEO GENERATOR FUNCTION
+# ==========================================
 def generate_video_windows(blueprint_json, topic):
     """Generate video from blueprint"""
     
@@ -364,16 +430,38 @@ def generate_video_windows(blueprint_json, topic):
         scene = UniversalGeneratedScene(blueprint_json)
         scene.render()
         
-        # Find video
+        # Find video in multiple possible locations
         video_path = None
-        media_videos = os.path.join('media', 'videos', '480p15')
+        possible_paths = [
+            os.path.join('media', 'videos', '720p30'),
+            os.path.join('media', 'videos', '480p15'),
+            os.path.join('media', 'videos', '1080p60')
+        ]
         
-        if os.path.exists(media_videos):
-            mp4_files = [f for f in os.listdir(media_videos) if f.endswith('.mp4')]
-            if mp4_files:
-                latest_file = max(mp4_files, key=lambda f: os.path.getmtime(os.path.join(media_videos, f)))
-                video_path = os.path.join(media_videos, latest_file)
+        print("🔍 Searching for generated video...\n")
         
+        for media_videos in possible_paths:
+            if os.path.exists(media_videos):
+                mp4_files = [f for f in os.listdir(media_videos) if f.endswith('.mp4')]
+                if mp4_files:
+                    latest_file = max(mp4_files, key=lambda f: os.path.getmtime(os.path.join(media_videos, f)))
+                    video_path = os.path.join(media_videos, latest_file)
+                    print(f"✅ Found video: {video_path}")
+                    break
+        
+        # If not found, search entire media folder
+        if not video_path and os.path.exists('media'):
+            print("   Searching entire media folder...")
+            for root, dirs, files in os.walk('media'):
+                for file in files:
+                    if file.endswith('.mp4') and output_name in file:
+                        video_path = os.path.join(root, file)
+                        print(f"✅ Found video: {video_path}")
+                        break
+                if video_path:
+                    break
+        
+        # Copy to output folder
         if video_path and os.path.exists(video_path):
             import shutil
             final_path = f"output/{output_name}_FINAL.mp4"
@@ -382,20 +470,22 @@ def generate_video_windows(blueprint_json, topic):
             print(f"\n{'='*60}")
             print(f"✅ VIDEO COMPLETE!")
             print(f"📹 Output: {final_path}")
-            print(f"💾 Size: {os.path.getsize(final_path) / 1024:.1f} KB")
+            print(f"💾 Size: {os.path.getsize(final_path) / (1024*1024):.2f} MB")
             print(f"{'='*60}\n")
             
             return final_path
         else:
-            print(f"❌ Video not found")
+            print(f"\n❌ Video not found in any location")
+            print(f"   Searched: {possible_paths}")
             return None
     
     except Exception as e:
-        print(f"❌ Error: {str(e)}")
+        print(f"\n❌ Error: {str(e)}")
         import traceback
         traceback.print_exc()
         return None
 
 
+
 if __name__ == "__main__":
-    print("\n🎬 Video Generator Test\n")
+    print("\n🎬 Video Generator Ready\n")

@@ -1,0 +1,52 @@
+{
+  "topic": "how JWT works",
+  "total_duration": 35,
+  "detail_level": "basic",
+  "narration_script": "This video provides a high-level overview of JSON Web Tokens, explaining their structure, usage, and benefits in authentication.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "What is JWT?",
+      "explanation": "JWT, or JSON Web Token, is a compact, URL-safe means of representing claims between two parties. It's commonly used in authentication and information exchange.",
+      "voiceover_text": "JWT stands for JSON Web Token, a secure way to transmit information between parties.",
+      "duration": 7,
+      "visual_description": "An animation showing the text 'JWT' with a lock symbol and arrows indicating information flow."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Structure of JWT",
+      "explanation": "A JWT consists of three parts: Header, Payload, and Signature. Each part is base64-encoded and separated by periods.",
+      "voiceover_text": "A JWT is made up of three parts: Header, Payload, and Signature, each encoded separately.",
+      "duration": 7,
+      "visual_description": "A diagram breaking down a JWT into three sections labeled Header, Payload, and Signature."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Header",
+      "explanation": "The Header typically contains the type of token and the signing algorithm used. It tells the recipient how to process the token.",
+      "voiceover_text": "The Header includes the token type and the algorithm for signing, guiding its processing.",
+      "duration": 7,
+      "visual_description": "A close-up view of the Header section of a JWT displaying its components."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Payload",
+      "explanation": "The Payload carries the claims, which are statements about an entity and additional data. These can be custom or predefined claims.",
+      "voiceover_text": "The Payload holds claims about the user and additional related information.",
+      "duration": 7,
+      "visual_description": "Visual representation of a Payload section showing various claims like 'user_id' and 'role'."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Signature",
+      "explanation": "The Signature is created by combining the encoded header, payload, and a secret key using the specified algorithm. This ensures the token's integrity.",
+      "voiceover_text": "The Signature verifies the authenticity of the token, ensuring it hasn't been tampered with.",
+      "duration": 7,
+      "visual_description": "Animation showing the process of creating a Signature from the Header, Payload, and secret key."
+    }
+  ],
+  "config": {
+    "length": "short",
+    "name": "Short & Fast"
+  }
+}

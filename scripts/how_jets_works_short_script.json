@@ -1,0 +1,52 @@
+{
+  "topic": "how jets works",
+  "total_duration": 35,
+  "detail_level": "basic",
+  "narration_script": "This video explains the basic principles of how jets function, from engines to lift.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Jet Engine Basics",
+      "explanation": "Jet engines work by sucking in air, compressing it, and mixing it with fuel. The fuel-air mixture is then ignited to produce thrust.",
+      "voiceover_text": "Jet engines operate by taking in air, compressing it, and igniting fuel to create powerful thrust.",
+      "duration": 7,
+      "visual_description": "Animation showing airflow into a jet engine, with sections labeled for compression and combustion."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Thrust Generation",
+      "explanation": "The combustion process in a jet engine generates hot gases that are expelled out the back, creating forward thrust. This principle is based on Newton's third law of motion.",
+      "voiceover_text": "Hot gases expelled from the engine create thrust, pushing the jet forward according to Newton's laws.",
+      "duration": 7,
+      "visual_description": "Illustration of gas flow out of a jet engine with arrows indicating thrust direction."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Lift Creation",
+      "explanation": "Jets achieve lift through their wings, which are shaped to create lower pressure on top. This difference in pressure lifts the aircraft into the sky.",
+      "voiceover_text": "Wings generate lift by creating lower pressure above them, allowing jets to soar into the air.",
+      "duration": 7,
+      "visual_description": "Diagram of an airplane wing showing airflow and pressure differences above and below the wing."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Control Surfaces",
+      "explanation": "Aircraft use control surfaces like ailerons, elevators, and rudders to maneuver. These surfaces adjust airflow to control the plane's direction and stability.",
+      "voiceover_text": "Control surfaces help pilots steer jets by adjusting airflow for precise movement and stability.",
+      "duration": 7,
+      "visual_description": "Animation showing a jet's ailerons and elevators moving during flight turns and climbs."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Flight Operations",
+      "explanation": "Jet operations involve various stages: takeoff, cruising, and landing. Each stage requires careful management of speed, altitude, and thrust.",
+      "voiceover_text": "Successful jet flights include takeoff, cruising, and landing, each needing careful speed and thrust management.",
+      "duration": 7,
+      "visual_description": "Scene showcasing a jet flying through its flight stages, highlighting takeoff, cruising altitude, and landing."
+    }
+  ],
+  "config": {
+    "length": "short",
+    "name": "Short & Fast"
+  }
+}

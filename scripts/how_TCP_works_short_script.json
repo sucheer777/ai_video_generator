@@ -1,0 +1,52 @@
+{
+  "topic": "how TCP works",
+  "total_duration": 35,
+  "detail_level": "basic",
+  "narration_script": "This video provides a quick overview of how TCP operates, covering its key features and functions.",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "TCP Overview",
+      "explanation": "TCP, or Transmission Control Protocol, is a fundamental network protocol used for reliable communication. It ensures data is sent accurately and in order between devices.",
+      "voiceover_text": "Let's start with an overview of TCP, a key protocol that guarantees reliable data transmission.",
+      "duration": 7,
+      "visual_description": "Animation showing the TCP logo with data packets flowing between two computers."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Connection Establishment",
+      "explanation": "TCP uses a three-way handshake to establish a connection. This process involves sending SYN and ACK packets to confirm both ends are ready to communicate.",
+      "voiceover_text": "TCP establishes connections using a three-way handshake to ensure both parties are ready to communicate.",
+      "duration": 7,
+      "visual_description": "Diagram illustrating the three-way handshake: SYN, SYN-ACK, and ACK."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Data Segmentation",
+      "explanation": "Before sending data, TCP divides it into smaller segments. Each segment includes a header with important information like sequence numbers for reordering.",
+      "voiceover_text": "Data is divided into segments, each with headers that help manage order and integrity.",
+      "duration": 7,
+      "visual_description": "Visual of larger data being split into several smaller packets, highlighting headers."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Error Checking",
+      "explanation": "TCP provides error checking through checksums. If a segment is corrupt or missing, TCP requests retransmission to ensure complete data delivery.",
+      "voiceover_text": "Error checking using checksums ensures that corrupted data is detected and retransmitted as needed.",
+      "duration": 7,
+      "visual_description": "Animation showing a packet with a checksum, followed by a packet being resent due to an error."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Connection Termination",
+      "explanation": "When communication is complete, TCP terminates the connection with a similar process to the handshake, ensuring all data is properly closed and acknowledged.",
+      "voiceover_text": "Finally, TCP gracefully closes connections to confirm that all data has been received and acknowledged.",
+      "duration": 7,
+      "visual_description": "Diagram showing the connection termination process with FIN and ACK packets."
+    }
+  ],
+  "config": {
+    "length": "short",
+    "name": "Short & Fast"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "topic": "how udp works",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to UDP",
+      "narration": "UDP is a simple way to send data quickly over the internet without checking for errors. It's commonly used for applications where speed is crucial, allowing packets to be sent without waiting for acknowledgments.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Computer A"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "right",
+          "label": "Computer B"
+        },
+        {
+          "type": "text",
+          "content": "UDP Data",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in Computer A and Computer B from left and right",
+        "Animate 'UDP Data' packet moving from Computer A to Computer B with an arrow",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Simple graphics of two computers with an animated data packet"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Packet structure",
+      "narration": "UDP packets contain basic info like source, destination, and data, but no error checking. This simplicity allows for faster transmission of data without the overhead of ensuring every packet is received correctly.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1.5,
+          "position": "center",
+          "label": "UDP Packet"
+        },
+        {
+          "type": "text",
+          "content": "Source Port\nDestination Port\nData",
+          "font_size": 20,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in UDP Packet rectangle",
+        "Show labeled sections with arrows pointing to each section",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Graphic of a UDP packet split into labeled sections"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Sending process",
+      "narration": "The sender sends packets quickly, without waiting for acknowledgment or error checking. This method allows for high-speed data transfer, making it ideal for applications that require real-time performance.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Sender"
+        },
+        {
+          "type": "arrow",
+          "color": "#4A90E2",
+          "position": "center",
+          "direction": "right"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "right",
+          "label": "Receiver"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in Sender and Receiver rectangles",
+        "Animate multiple arrows representing packets flying from Sender to Receiver",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animated representation of packets being sent rapidly"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Receiving process",
+      "narration": "The receiver gets the packets, but there is no guarantee they arrive in order or are error-free. Some packets may overlap or arrive out of sequence, which can affect the overall data integrity.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "center",
+          "label": "Receiver"
+        },
+        {
+          "type": "text",
+          "content": "Packets Arriving",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in Receiver rectangle",
+        "Animate packets arriving at random intervals, some overlapping",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Visual of a receiver with overlapping packets"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Usage of UDP",
+      "narration": "UDP is used for real-time apps like video streaming where speed is more important than perfect accuracy. Applications such as gaming and chat rely on UDP to provide a seamless experience despite potential data loss.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "icon"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "center",
+          "label": "Real-Time Apps"
+        },
+        {
+          "type": "text",
+          "content": "Video Streaming\nOnline Gaming\nChat Applications",
+          "font_size": 20,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in Real-Time Apps rectangle",
+        "Animate text appearing one by one",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Icons representing different real-time applications"
+    }
+  ]
+}

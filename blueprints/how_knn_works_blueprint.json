@@ -1,0 +1,185 @@
+{
+  "topic": "how knn works",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to KNN",
+      "narration": "KNN is a simple method to classify data points based on their neighbors. It uses the concept of proximity in a multi-dimensional space to determine the category of a new data point by looking at how many of its nearest neighbors belong to each class. This technique is widely used in various fields for effective classification.",
+      "duration": 5,
+      "visual_elements": [
+        "scatter_plot",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "scatter_plot",
+          "points": [
+            {
+              "color": "#FF5733",
+              "label": "Class A"
+            },
+            {
+              "color": "#33FF57",
+              "label": "Class B"
+            },
+            {
+              "color": "#3357FF",
+              "label": "Class C"
+            }
+          ],
+          "position": "center"
+        },
+        {
+          "type": "text",
+          "content": "Data Points",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in scatter plot with colored dots",
+        "Hold for 3 seconds",
+        "Fade out scatter plot"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Colorful 2D scatter plot with labeled classes"
+    },
+    {
+      "scene_number": 2,
+      "concept": "New data point",
+      "narration": "Suppose we have a new point to classify, shown here as a star. This star represents the new data point that we want to categorize according to the existing classes displayed on the scatter plot. Its classification will depend on the neighboring points around it.",
+      "duration": 5,
+      "visual_elements": [
+        "star",
+        "highlight"
+      ],
+      "element_list": [
+        {
+          "type": "star",
+          "color": "#FFD700",
+          "size": 1,
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in star at center",
+        "Pulse star to draw attention",
+        "Hold for 3 seconds",
+        "Fade out star"
+      ],
+      "timing": "5-10 seconds",
+      "transitions": "fade_in, pulse, fade_out",
+      "asset_prompts": "Highlight new data point as a star"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Finding neighbors",
+      "narration": "KNN finds the closest points to the new one by measuring distances. The algorithm calculates the distance from the new point to all other existing points and identifies the nearest neighbors based on these calculations. This visual representation shows circles around the new point highlighting its closest neighbors.",
+      "duration": 5,
+      "visual_elements": [
+        "circles",
+        "lines"
+      ],
+      "element_list": [
+        {
+          "type": "circle",
+          "color": "#4A90E2",
+          "radius": 2,
+          "position": "center"
+        },
+        {
+          "type": "line",
+          "start": "center",
+          "end": "nearest_point_position",
+          "color": "#FFFFFF"
+        }
+      ],
+      "animation_instructions": [
+        "Draw circles around the star indicating neighbors",
+        "Animate lines connecting star to nearest points",
+        "Hold for 3 seconds",
+        "Fade out circles and lines"
+      ],
+      "timing": "10-15 seconds",
+      "transitions": "draw_circles, animate_lines, fade_out",
+      "asset_prompts": "Visualize neighbor points with circles and connecting lines"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Voting for classification",
+      "narration": "The nearby points vote on which class the new point belongs to. Each neighbor contributes its class label, and the votes are counted to determine which class has the majority. This process illustrates how collective input from neighbors influences the classification outcome for the new point.",
+      "duration": 5,
+      "visual_elements": [
+        "arrows",
+        "tally"
+      ],
+      "element_list": [
+        {
+          "type": "arrow",
+          "color": "#FF5733",
+          "direction": "to_class_A",
+          "label": "Vote for Class A"
+        },
+        {
+          "type": "arrow",
+          "color": "#33FF57",
+          "direction": "to_class_B",
+          "label": "Vote for Class B"
+        },
+        {
+          "type": "tally",
+          "votes": {
+            "Class A": 2,
+            "Class B": 3
+          },
+          "position": "right"
+        }
+      ],
+      "animation_instructions": [
+        "Animate arrows pointing towards class labels",
+        "Display tally count next to votes",
+        "Hold for 3 seconds",
+        "Fade out arrows and tally"
+      ],
+      "timing": "15-20 seconds",
+      "transitions": "animate_arrows, display_tally, fade_out",
+      "asset_prompts": "Voting process representation with arrows and tally display"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Final classification",
+      "narration": "Based on the votes, the new point is assigned to the majority class! In this example, since Class B received the most votes, the new star is colored accordingly. This final step highlights how KNN effectively classifies a new data point based on its neighbors' input.",
+      "duration": 5,
+      "visual_elements": [
+        "colored_star",
+        "checkmark"
+      ],
+      "element_list": [
+        {
+          "type": "colored_star",
+          "color": "#33FF57",
+          "size": 1,
+          "position": "center"
+        },
+        {
+          "type": "checkmark",
+          "color": "#FFFFFF",
+          "size": 0.5,
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Change star color to match majority class",
+        "Animate checkmark appearing above star",
+        "Hold for 3 seconds",
+        "Fade out scene"
+      ],
+      "timing": "20-25 seconds",
+      "transitions": "change_color, animate_checkmark, fade_out",
+      "asset_prompts": "Final classification display with a colored star and checkmark"
+    }
+  ]
+}

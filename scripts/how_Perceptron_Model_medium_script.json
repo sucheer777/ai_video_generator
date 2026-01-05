@@ -1,0 +1,53 @@
+{
+  "topic": "how Perceptron Model",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to Perceptron",
+      "narration": "The perceptron is a simple algorithm used for binary classification in machine learning.",
+      "visual": "Animation of a brain icon with binary numbers popping up around it, title 'Perceptron' appearing."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Input features and weights",
+      "narration": "It takes multiple input features, each with associated weights that determine their importance.",
+      "visual": "Show several input nodes labeled X1, X2, X3 connected by lines to a central node, with weights w1, w2, w3 displayed on lines."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Weighted sum calculation",
+      "narration": "The perceptron computes a weighted sum of inputs to decide the output.",
+      "visual": "Visual of inputs multiplied by weights, summing up as a linear addition, with equations: z = w1X1 + w2X2 + ... "
+    },
+    {
+      "scene_number": 4,
+      "concept": "Activation function",
+      "narration": "This sum passes through an activation function, typically a step, to produce the final decision.",
+      "visual": "Show the sum entering a step function, resulting in an output of either 0 or 1."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Decision boundary",
+      "narration": "The perceptron finds a decision boundary to separate different classes in the feature space.",
+      "visual": "Graph with two classes now separated by a line, with input points on either side."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Learning process",
+      "narration": "The perceptron learns by adjusting weights based on errors, improving classification over time.",
+      "visual": "Animation of weights updating after misclassification, with error correction arrows."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Limitations",
+      "narration": "While effective for linearly separable data, it struggles with complex, non-linear patterns.",
+      "visual": "Show a non-linear dataset with decision boundary unable to separate all points correctly."
+    },
+    {
+      "scene_number": 8,
+      "concept": "Summary",
+      "narration": "The perceptron is a fundamental building block for more advanced neural networks.",
+      "visual": "Show a simple neural network evolving into a multi-layer network, ending with a text overlay 'Foundation of Deep Learning.'"
+    }
+  ]
+}

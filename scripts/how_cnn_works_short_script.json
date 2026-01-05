@@ -1,0 +1,35 @@
+{
+  "topic": "how cnn works",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to CNN",
+      "narration": "A CNN is a type of neural network that helps computers recognize images and patterns.",
+      "visual": "An animated image of a computer analyzing a picture, with the text 'CNN' displayed prominently."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Input Image",
+      "narration": "First, the CNN takes in a picture or visual data.",
+      "visual": "A simple photo of a cat being fed into a computer or screen."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Feature Extraction",
+      "narration": "Then, the CNN uses filters to detect important features like edges and shapes.",
+      "visual": "Animation showing filters moving over the image, highlighting edges and contours."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Processing Layers",
+      "narration": "These features are processed through multiple layers to understand the image better.",
+      "visual": "Layers stacking with simplified icons representing processing steps, culminating in classifying the object."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Output Result",
+      "narration": "Finally, the CNN identifies what’s in the picture, like 'This is a cat'.",
+      "visual": "Screen showing the label 'Cat' with a checkmark, completing the recognition process."
+    }
+  ]
+}

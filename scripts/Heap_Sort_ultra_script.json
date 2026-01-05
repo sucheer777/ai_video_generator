@@ -1,0 +1,101 @@
+{
+  "topic": "Heap Sort",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to Heap Sort",
+      "narration": "Heap Sort is a widely used sorting algorithm based on the binary heap data structure. It efficiently sorts elements in O(n log n) time.",
+      "visual": "An animated title card displaying 'Heap Sort' with graphics of heaps."
+    },
+    {
+      "scene_number": 2,
+      "concept": "What is a Heap?",
+      "narration": "A heap is a special tree-based data structure satisfying the heap property. In a max heap, for any given node, the value of that node is greater than or equal to the values of its children.",
+      "visual": "An illustration of a max heap tree showing nodes and their relationships."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Types of Heaps",
+      "narration": "There are two types of heaps: Max Heap and Min Heap. Max heaps allow parent nodes to be larger, while min heaps allow parent nodes to be smaller than their children.",
+      "visual": "Side-by-side comparison of a max heap and a min heap with labeled nodes."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Heap Sort Overview",
+      "narration": "Heap Sort consists of two main phases: building a heap from the input data and then repeatedly extracting the maximum element.",
+      "visual": "A flowchart illustrating the two phases of Heap Sort."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Building a Max Heap",
+      "narration": "The first step is to convert the array into a max heap. This can be done using a bottom-up approach.",
+      "visual": "Animation of an array being transformed into a max heap, level by level."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Heapify Function",
+      "narration": "The heapify function ensures the subtree rooted at a node satisfies the heap property. It recursively checks and swaps nodes as needed.",
+      "visual": "Demonstration of the heapify process with visual indicators of swaps."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Extracting Maximum",
+      "narration": "Once the max heap is built, the maximum element is at the root. We swap it with the last element and reduce the heap size.",
+      "visual": "Animation showing the root being swapped with the last element of the heap."
+    },
+    {
+      "scene_number": 8,
+      "concept": "Restoring Heap Order",
+      "narration": "After extracting the maximum, we call heapify on the root to restore the heap order.",
+      "visual": "Visuals of the heap being heapified again after the extraction process."
+    },
+    {
+      "scene_number": 9,
+      "concept": "Repeating Process",
+      "narration": "This process of extracting the maximum and restoring the heap continues until the heap size is reduced to one.",
+      "visual": "Animation showing multiple iterations of extraction and heapifying."
+    },
+    {
+      "scene_number": 10,
+      "concept": "Time Complexity",
+      "narration": "Heap Sort has a time complexity of O(n log n) for all cases, making it efficient even for large datasets.",
+      "visual": "Graph comparing Heap Sort's time complexity to other sorting algorithms like Quick Sort and Merge Sort."
+    },
+    {
+      "scene_number": 11,
+      "concept": "Space Complexity",
+      "narration": "Heap Sort is an in-place sorting algorithm, requiring O(1) additional space for the sorted output.",
+      "visual": "Illustration showing how heap sort operates in memory without needing extra space."
+    },
+    {
+      "scene_number": 12,
+      "concept": "Advantages of Heap Sort",
+      "narration": "Heap Sort is not recursive and has a predictable runtime, making it suitable for real-time applications.",
+      "visual": "List of advantages appearing next to relevant icons, like 'In-place' and 'Stable.'"
+    },
+    {
+      "scene_number": 13,
+      "concept": "Disadvantages of Heap Sort",
+      "narration": "However, Heap Sort is not a stable sorting algorithm and performs poorly on data that is already sorted.",
+      "visual": "List of disadvantages with icons, such as 'Not Stable' and 'Slow for Nearly Sorted.'"
+    },
+    {
+      "scene_number": 14,
+      "concept": "Applications of Heap Sort",
+      "narration": "Heap Sort is used in various applications, including priority queues and scheduling algorithms.",
+      "visual": "Scenes depicting a priority queue in action and scheduling processes."
+    },
+    {
+      "scene_number": 15,
+      "concept": "Heap Sort vs Other Algorithms",
+      "narration": "Compared to Quick Sort and Merge Sort, Heap Sort provides a good balance between speed and resource usage.",
+      "visual": "Comparison chart highlighting different sorting algorithms' strength and weaknesses."
+    },
+    {
+      "scene_number": 16,
+      "concept": "Conclusion",
+      "narration": "In summary, Heap Sort is a robust sorting algorithm worth considering for various computing tasks.",
+      "visual": "Closing screen summarizing Heap Sort with key points and encouraging viewers to learn more."
+    }
+  ]
+}

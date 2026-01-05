@@ -1,0 +1,256 @@
+{
+  "topic": "explain nlp",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to NLP",
+      "narration": "Natural Language Processing, or NLP, helps computers understand human language by processing text and speech data. In this scene, we'll introduce NLP as a key technology enabling machines to comprehend and interpret human communication.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "speech_bubbles"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1,
+          "position": "center",
+          "label": "NLP"
+        },
+        {
+          "type": "text",
+          "content": "Natural Language Processing (NLP)",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "speech_bubbles",
+          "quantity": 3,
+          "positions": [
+            "top-left",
+            "top-right",
+            "bottom"
+          ],
+          "content": [
+            "Helps computers understand",
+            "human language",
+            ""
+          ]
+        }
+      ],
+      "animation_instructions": [
+        "Fade in the 'NLP' rectangle at the center",
+        "Animate speech bubbles appearing around the rectangle",
+        "Hold for 2 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Simple animated text with speech bubbles around 'NLP' in a clean style"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Text analysis",
+      "narration": "NLP allows computers to read and analyze text, such as identifying individual words and their meanings. This process helps machines understand the structure and semantics of written language, enabling tasks like keyword extraction and sentiment analysis.",
+      "duration": 5,
+      "visual_elements": [
+        "document",
+        "highlighted words",
+        "arrows",
+        "definition boxes"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 2,
+          "position": "center",
+          "label": "Document"
+        },
+        {
+          "type": "text",
+          "content": "Sample Text Document",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top-center"
+        },
+        {
+          "type": "highlight",
+          "content": "Words to analyze",
+          "positions": [
+            "slash",
+            "underline"
+          ]
+        },
+        {
+          "type": "arrows",
+          "from": "highlighted words",
+          "to": "definition boxes"
+        },
+        {
+          "type": "rectangle",
+          "color": "#50E3C2",
+          "width": 1.5,
+          "height": 0.75,
+          "label": "Word Meaning",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Show document appearing in the center",
+        "Highlight specific words one by one",
+        "Arrow points to definition boxes appearing sequentially",
+        "Hold for 2 seconds",
+        "Fade out elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Illustration of a document with highlighted words and arrows pointing to definitions"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Understanding context",
+      "narration": "This scene demonstrates how NLP helps computers understand the context and overall meaning of sentences. Key words are highlighted, and the system interprets the sentence's intent, often with a robot or AI figure thinking about the meaning.",
+      "duration": 5,
+      "visual_elements": [
+        "sentence",
+        "highlighted keywords",
+        "thinking cloud",
+        "robot icon"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1,
+          "position": "center",
+          "label": "Sentence"
+        },
+        {
+          "type": "text",
+          "content": "The quick brown fox jumps over the lazy dog",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top-center"
+        },
+        {
+          "type": "highlighted_keywords",
+          "content": [
+            "quick",
+            "fox",
+            "lazy"
+          ]
+        },
+        {
+          "type": "think_cloud",
+          "content": "Understanding meaning",
+          "position": "above robot"
+        },
+        {
+          "type": "robot_icon",
+          "position": "bottom-right"
+        }
+      ],
+      "animation_instructions": [
+        "Display sentence with highlighted words",
+        "Show robot with thinking cloud above",
+        "Animate the cloud to emphasize comprehension",
+        "Hold for 2 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Sentence with highlighted keywords and a thinking robot"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Applications",
+      "narration": "NLP is used in various applications, including chatbots, translation tools, and voice assistants, enabling machines to communicate with humans effectively and seamlessly in different languages and contexts.",
+      "duration": 5,
+      "visual_elements": [
+        "icon",
+        "flowchart"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "left",
+          "label": "Chatbot"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "center",
+          "label": "Translation Tool"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "right",
+          "label": "Voice Assistant"
+        }
+      ],
+      "animation_instructions": [
+        "Slide icons or boxes onto the scene from sides",
+        "Connect each with arrows to indicate their connection to NLP",
+        "Emphasize each application icon briefly",
+        "Hold for 2 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Icons representing chatbot, translation, and voice assistant with connecting arrows"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Summary",
+      "narration": "Overall, NLP helps computers understand and work with human language more easily, enabling smarter and more natural interactions between people and machines.",
+      "duration": 5,
+      "visual_elements": [
+        "robot",
+        "speech_bubble"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 2,
+          "position": "center",
+          "label": "Friendly Robot"
+        },
+        {
+          "type": "speech_bubble",
+          "content": "\"Understanding Human Language\"",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "above robot"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in the robot at center",
+        "Display speech bubble with text",
+        "Optional: robot waves or gestures",
+        "Hold for 2 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Friendly robot holding a speech bubble with text about language understanding"
+    }
+  ]
+}

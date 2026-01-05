@@ -2,6 +2,20 @@ import os
 import json
 from gtts import gTTS
 import subprocess
+from pydub import AudioSegment
+from pydub.silence import split_on_silence
+
+# Set absolute path to ffmpeg
+FFMPEG_PATH = r"C:\ffmpeg\bin\ffmpeg.exe"
+
+# Verify ffmpeg exists
+if not os.path.exists(FFMPEG_PATH):
+    print(f"⚠️  Warning: FFmpeg not found at {FFMPEG_PATH}")
+    FFMPEG_PATH = "ffmpeg"
+
+# Set pydub to use our ffmpeg
+AudioSegment.converter = FFMPEG_PATH
+AudioSegment.ffmpeg = FFMPEG_PATH
 
 
 def generate_voice_for_scene(text, scene_number, output_folder='temp_audio'):
@@ -12,28 +26,87 @@ def generate_voice_for_scene(text, scene_number, output_folder='temp_audio'):
     if not text:
         return None
     
-    tts = gTTS(text=text, lang='en', slow=False)
-    audio_file = os.path.join(output_folder, f'scene_{scene_number}.mp3')
-    tts.save(audio_file)
-    
-    print(f"     ✓ Generated: {len(text)} chars")
-    return audio_file
+    try:
+        tts = gTTS(text=text, lang='en', slow=False)
+        audio_file = os.path.join(output_folder, f'scene_{scene_number}.mp3')
+        tts.save(audio_file)
+        
+        if os.path.exists(audio_file):
+            # Get duration
+            audio = AudioSegment.from_mp3(audio_file)
+            duration = len(audio) / 1000.0
+            print(f"     ✓ Generated: {duration:.1f}s ({len(text)} chars)")
+            return audio_file
+        else:
+            print(f"     ✗ Failed to save")
+            return None
+            
+    except Exception as e:
+        print(f"     ✗ Error: {e}")
+        return None
+
+
+def get_video_duration(video_path):
+    """Get video duration using ffprobe"""
+    try:
+        result = subprocess.run([
+            FFMPEG_PATH.replace('ffmpeg.exe', 'ffprobe.exe'),
+            '-v', 'error',
+            '-show_entries', 'format=duration',
+            '-of', 'default=noprint_wrappers=1:nokey=1',
+            video_path
+        ], capture_output=True, text=True)
+        
+        return float(result.stdout.strip())
+    except:
+        return None
 
 
 def add_voice_to_video(video_path, blueprint_json, output_path=None):
-    """Add voice narration using ffmpeg"""
+    """Add voice narration synced with video timing"""
     
-    print(f"🎤 Adding voice narration...\n")
+    print(f"🎤 Adding voice narration (synchronized)...\n")
+    print(f"📹 Input video: {video_path}")
+    print(f"   Exists: {os.path.exists(video_path)}")
+    print(f"   Size: {os.path.getsize(video_path)/1024:.1f} KB\n")
     
     try:
+        # Check ffmpeg
+        try:
+            result = subprocess.run([FFMPEG_PATH, '-version'], 
+                                  capture_output=True, text=True, timeout=5)
+            version = result.stdout.split('\n')[0]
+            print(f"✅ {version}\n")
+        except FileNotFoundError:
+            print(f"❌ FFmpeg not found at: {FFMPEG_PATH}")
+            return video_path
+        except Exception as e:
+            print(f"⚠️  FFmpeg check failed: {e}\n")
+            return video_path
+        
+        # Get video duration
+        video_duration = get_video_duration(video_path)
+        
+        if not video_duration:
+            print("⚠️  Could not detect video duration, using default timing\n")
+            video_duration = 35.0
+        else:
+            print(f"📊 Video duration: {video_duration:.1f}s\n")
+        
         scenes = blueprint_json.get('storyboard', [])
         
         if not scenes:
             print("❌ No scenes in blueprint")
             return video_path
         
+        num_scenes = len(scenes)
+        scene_duration = video_duration / num_scenes
+        
+        print(f"📋 Scenes: {num_scenes}")
+        print(f"⏱️  Time per scene: {scene_duration:.1f}s\n")
+        
         # Generate audio for each scene
-        audio_files = []
+        audio_segments = []
         
         print("🎙️  Generating speech:\n")
         
@@ -51,72 +124,111 @@ def add_voice_to_video(video_path, blueprint_json, output_path=None):
             text = narration if narration else concept
             
             if text and len(text) > 5:
-                print(f"  Scene {i+1}: \"{text[:70]}...\"")
+                print(f"  Scene {i+1}/{num_scenes}: \"{text[:60]}...\"")
                 audio_file = generate_voice_for_scene(text, i+1)
-                if audio_file:
-                    audio_files.append(audio_file)
+                
+                if audio_file and os.path.exists(audio_file):
+                    # Load audio
+                    audio = AudioSegment.from_mp3(audio_file)
+                    audio_duration = len(audio) / 1000.0
+                    
+                    # Adjust speed to fit scene duration
+                    if audio_duration > scene_duration * 0.95:
+                        # Speed up if too long
+                        speedup_factor = audio_duration / (scene_duration * 0.9)
+                        audio = audio.speedup(playback_speed=speedup_factor)
+                        print(f"     ⚡ Sped up {speedup_factor:.2f}x to fit {scene_duration:.1f}s")
+                    
+                    elif audio_duration < scene_duration * 0.5:
+                        # If too short, add pause at the end
+                        silence_duration = int((scene_duration - audio_duration) * 1000)
+                        silence = AudioSegment.silent(duration=silence_duration)
+                        audio = audio + silence
+                        print(f"     ⏸️  Added {silence_duration/1000:.1f}s pause")
+                    
+                    audio_segments.append(audio)
+                    os.remove(audio_file)  # Clean up immediately
+            else:
+                # Add silence for scene without narration
+                silence = AudioSegment.silent(duration=int(scene_duration * 1000))
+                audio_segments.append(silence)
+                print(f"  Scene {i+1}/{num_scenes}: [Silent]")
         
-        if not audio_files:
+        if not audio_segments:
             print("\n❌ No narration found in blueprint")
             return video_path
         
-        print(f"\n✅ Generated {len(audio_files)} audio clips\n")
+        print(f"\n✅ Generated {len(audio_segments)} audio segments\n")
         
-        # Concatenate audio files
-        print("🔊 Combining audio...")
+        # Combine all audio segments
+        print("🔊 Combining audio with timing...")
         
-        # Create file list for ffmpeg
-        with open('temp_audio/filelist.txt', 'w') as f:
-            for audio in audio_files:
-                f.write(f"file '{os.path.abspath(audio)}'\n")
+        combined_audio = AudioSegment.empty()
+        for segment in audio_segments:
+            combined_audio += segment
         
-        combined_audio = 'temp_audio/combined.mp3'
+        combined_duration = len(combined_audio) / 1000.0
         
-        # Concatenate with ffmpeg
-        subprocess.run([
-            'ffmpeg', '-y', '-f', 'concat', '-safe', '0',
-            '-i', 'temp_audio/filelist.txt',
-            '-c', 'copy', combined_audio
-        ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        print(f"   Audio total: {combined_duration:.1f}s")
+        print(f"   Video total: {video_duration:.1f}s")
         
-        if not os.path.exists(combined_audio):
-            print("❌ Failed to combine audio")
-            return video_path
+        # Adjust final audio to match video exactly
+        if combined_duration > video_duration:
+            print(f"   Trimming audio to match video...")
+            combined_audio = combined_audio[:int(video_duration * 1000)]
+        elif combined_duration < video_duration:
+            print(f"   Adding silence to match video...")
+            silence = AudioSegment.silent(duration=int((video_duration - combined_duration) * 1000))
+            combined_audio = combined_audio + silence
+        
+        # Save combined audio
+        os.makedirs('temp_audio', exist_ok=True)
+        combined_audio_path = os.path.abspath('temp_audio/combined.mp3')
+        combined_audio.export(combined_audio_path, format='mp3', bitrate='192k')
+        
+        print(f"   ✅ Combined: {os.path.getsize(combined_audio_path)/1024:.1f} KB\n")
         
         # Set output path
         if output_path is None:
             base = os.path.splitext(video_path)[0]
             output_path = f"{base}_with_voice.mp4"
         
-        print("🎬 Merging audio with video...\n")
+        output_path = os.path.abspath(output_path)
+        video_path_abs = os.path.abspath(video_path)
         
-        # Merge video + audio with ffmpeg
-        subprocess.run([
-            'ffmpeg', '-y',
-            '-i', video_path,
-            '-i', combined_audio,
+        print(f"🎬 Merging audio with video...\n")
+        
+        # Merge video + audio
+        result = subprocess.run([
+            FFMPEG_PATH, '-y',
+            '-i', video_path_abs,
+            '-i', combined_audio_path,
+            '-map', '0:v',
+            '-map', '1:a',
             '-c:v', 'copy',
             '-c:a', 'aac',
             '-b:a', '192k',
             '-shortest',
             output_path
-        ], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        ], capture_output=True, text=True)
+        
+        if result.returncode != 0:
+            print(f"❌ FFmpeg merge failed!")
+            print(f"   STDERR:\n{result.stderr}")
+            return video_path
         
         if not os.path.exists(output_path):
-            print("❌ Failed to merge video and audio")
+            print(f"❌ Output video not created")
             return video_path
         
         # Cleanup
         print("🧹 Cleaning up...")
-        for audio_file in audio_files:
-            if os.path.exists(audio_file):
-                os.remove(audio_file)
         
-        if os.path.exists(combined_audio):
-            os.remove(combined_audio)
-        
-        if os.path.exists('temp_audio/filelist.txt'):
-            os.remove('temp_audio/filelist.txt')
+        if os.path.exists(combined_audio_path):
+            try:
+                os.remove(combined_audio_path)
+            except:
+                pass
         
         try:
             os.rmdir('temp_audio')
@@ -124,9 +236,10 @@ def add_voice_to_video(video_path, blueprint_json, output_path=None):
             pass
         
         print(f"\n{'='*60}")
-        print(f"✅ VOICE ADDED!")
+        print(f"✅ VOICE ADDED & SYNCHRONIZED!")
         print(f"📹 Output: {output_path}")
         print(f"💾 Size: {os.path.getsize(output_path) / (1024*1024):.2f} MB")
+        print(f"⏱️  Duration: {video_duration:.1f}s")
         print(f"{'='*60}\n")
         
         return output_path

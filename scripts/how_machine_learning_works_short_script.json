@@ -1,0 +1,35 @@
+{
+  "topic": "how machine learning works",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Brief concept",
+      "narration": "Machine learning is a branch of artificial intelligence that enables computers to learn from data and improve over time.",
+      "visual": "Animation of a computer with gears turning and data flowing into it, representing input and learning."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Data collection",
+      "narration": "It all starts with data. Machine learning systems need large amounts of data to identify patterns.",
+      "visual": "A visual of various data sources like images, text, and numbers being collected into a database."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Training the model",
+      "narration": "Next, we train a model using this data. The model learns to recognize patterns and make predictions.",
+      "visual": "A flowchart showing a dataset feeding into a machine learning model, with arrows indicating learning and adjustments."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Making predictions",
+      "narration": "Once trained, the model can make predictions on new, unseen data based on what it learned.",
+      "visual": "A split screen showing a trained model on one side and new data being input on the other, with results appearing."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Continuous improvement",
+      "narration": "Finally, as more data comes in, the model can be updated, improving its accuracy over time.",
+      "visual": "An animation of a bar graph showing increasing accuracy as more data is fed into the model, with a progress indicator."
+    }
+  ]
+}

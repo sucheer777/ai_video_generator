@@ -1,0 +1,249 @@
+{
+  "topic": "how ann works",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Input Layer",
+      "narration": "The ANN starts by receiving data through the input layer, where each neuron represents a feature of the data, like pixel values or sensor readings. This initial stage is crucial as it allows the network to process raw data effectively.",
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 0.5,
+          "position": "left",
+          "label": "Neuron 1"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 0.5,
+          "position": "left",
+          "label": "Neuron 2"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 0.5,
+          "position": "left",
+          "label": "Neuron 3"
+        },
+        {
+          "type": "text",
+          "content": "Input Layer",
+          "font_size": 32,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Slide in neurons from left",
+        "Hold for 5 seconds",
+        "Fade out"
+      ],
+      "timing": "0-7 seconds",
+      "transitions": "fade_in, slide_in, fade_out",
+      "asset_prompts": "Visual of input layer with labeled neurons"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Weighted Connections",
+      "narration": "Information flows through connections that have weights, which determine how much influence one neuron has on the next layer. These weights are essential for the ANN to learn and adapt its behavior over time.",
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "arrow",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 0.5,
+          "position": "left",
+          "label": "Neuron A"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 0.5,
+          "position": "right",
+          "label": "Neuron B"
+        },
+        {
+          "type": "arrow",
+          "color": "#FFFFFF",
+          "width": 0.1,
+          "height": 0,
+          "position": "middle",
+          "label": "Weight"
+        },
+        {
+          "type": "text",
+          "content": "Weighted Connections",
+          "font_size": 32,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Draw arrow from Neuron A to Neuron B",
+        "Hold for 5 seconds",
+        "Fade out"
+      ],
+      "timing": "7-14 seconds",
+      "transitions": "fade_in, draw_arrow, fade_out",
+      "asset_prompts": "Illustration of weighted connections between neurons"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Activation Function",
+      "narration": "Neurons apply an activation function to the weighted sum of inputs to decide if they should activate and pass information forward. This process determines whether the neuron 'fires' based on the received signals.",
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 0.5,
+          "position": "left",
+          "label": "Weighted Sum"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 0.5,
+          "position": "right",
+          "label": "Activation Function"
+        },
+        {
+          "type": "arrow",
+          "color": "#FFFFFF",
+          "width": 0.1,
+          "height": 0,
+          "position": "middle",
+          "label": "Output"
+        },
+        {
+          "type": "text",
+          "content": "Activation Function",
+          "font_size": 32,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Show Weighted Sum and Activation Function rectangles",
+        "Draw arrow indicating output from Activation Function",
+        "Hold for 5 seconds",
+        "Fade out"
+      ],
+      "timing": "14-21 seconds",
+      "transitions": "fade_in, show_elements, fade_out",
+      "asset_prompts": "Diagram showing activation function process"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Learning through Adjustment",
+      "narration": "The network learns by adjusting weights based on errors, using a process called backpropagation to improve accuracy over time. This continual adjustment is key to refining the network's predictions.",
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "arrow",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 0.5,
+          "position": "left",
+          "label": "Error Calculation"
+        },
+        {
+          "type": "arrow",
+          "color": "#FFFFFF",
+          "width": 0.1,
+          "height": 0,
+          "position": "middle",
+          "label": "Adjust Weights"
+        },
+        {
+          "type": "text",
+          "content": "Learning Process",
+          "font_size": 32,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Show Error Calculation rectangle",
+        "Draw arrow showing adjustment to weights",
+        "Hold for 5 seconds",
+        "Fade out"
+      ],
+      "timing": "21-28 seconds",
+      "transitions": "fade_in, show_elements, fade_out",
+      "asset_prompts": "Flowchart of learning process in ANN"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Output Layer & Prediction",
+      "narration": "Finally, the output layer produces the result, such as a classification or prediction, based on the processed data. This is the final stage where the network's work culminates in a meaningful outcome.",
+      "duration": 7,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 0.5,
+          "position": "center",
+          "label": "Output Result"
+        },
+        {
+          "type": "text",
+          "content": "Output Layer",
+          "font_size": 32,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Show Output Result rectangle",
+        "Hold for 5 seconds",
+        "Fade out"
+      ],
+      "timing": "28-35 seconds",
+      "transitions": "fade_in, show_elements, fade_out",
+      "asset_prompts": "Diagram of output layer producing results"
+    }
+  ]
+}

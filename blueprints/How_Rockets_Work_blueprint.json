@@ -1,0 +1,296 @@
+{
+  "topic": "How Rockets Work",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to Rockets",
+      "narration": "Rockets are powerful vehicles that travel beyond Earth\u2019s atmosphere by using controlled explosions. They are designed to overcome Earth's gravitational pull and enter the vastness of space, enabling exploration and scientific research.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Rocket"
+        },
+        {
+          "type": "text",
+          "content": "Introduction to Rockets",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle on left",
+        "Fade in title text at center",
+        "Hold for 3 seconds",
+        "Fade out elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animation of a rocket standing on a launch pad with Earth in the background."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Rocket Components",
+      "narration": "A typical rocket has three main parts: the engines, fuel tanks, and payload at the top. These components work together to ensure the rocket can launch, travel through space, and deliver its payload effectively.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Components"
+        },
+        {
+          "type": "text",
+          "content": "Rocket Components",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle on left",
+        "Fade in title text at center",
+        "Hold for 3 seconds",
+        "Fade out elements"
+      ],
+      "timing": "5-10 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Detailed labeled diagram of a rocket highlighting the engines, fuel tanks, and payload."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Fuel and Combustion",
+      "narration": "Rocket engines burn fuel and oxidizer to produce hot gases that rapidly expand and create thrust. This process is crucial for generating the force needed to propel the rocket into space.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Fuel Process"
+        },
+        {
+          "type": "text",
+          "content": "Fuel and Combustion",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle on left",
+        "Fade in title text at center",
+        "Hold for 3 seconds",
+        "Fade out elements"
+      ],
+      "timing": "10-15 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Close-up animation showing fuel and oxidizer mixing, igniting, and producing high-pressure gases."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Thrust Generation",
+      "narration": "According to Newton's Third Law, the expulsion of gases downward pushes the rocket upward with equal force. This principle is fundamental to how rockets achieve lift-off and navigate in space.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Thrust Mechanism"
+        },
+        {
+          "type": "text",
+          "content": "Thrust Generation",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle on left",
+        "Fade in title text at center",
+        "Hold for 3 seconds",
+        "Fade out elements"
+      ],
+      "timing": "15-20 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Illustration of gases being expelled downward, with arrows showing the resulting upward thrust."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Overcoming Gravity",
+      "narration": "The rocket must generate enough thrust to counteract Earth's gravity and lift off. This requires precise calculations and engineering to ensure successful launches.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Lift-Off"
+        },
+        {
+          "type": "text",
+          "content": "Overcoming Gravity",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle on left",
+        "Fade in title text at center",
+        "Hold for 3 seconds",
+        "Fade out elements"
+      ],
+      "timing": "20-25 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Rocket lifting off from the launch pad, rising steadily with a trail of smoke and flame."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Space Travel",
+      "narration": "Once in space, rockets use smaller engines or thrusters to maneuver and change direction. This capability is critical for reaching specific destinations and conducting missions.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Maneuvering"
+        },
+        {
+          "type": "text",
+          "content": "Space Travel",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle on left",
+        "Fade in title text at center",
+        "Hold for 3 seconds",
+        "Fade out elements"
+      ],
+      "timing": "25-30 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Rocket in space adjusting its orientation with small thrusters firing."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Reentry and Landing",
+      "narration": "After mission completion, rockets or capsules re-enter Earth's atmosphere, using heat shields for protection against intense heat. This process is critical for safe returns.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Reentry"
+        },
+        {
+          "type": "text",
+          "content": "Reentry and Landing",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle on left",
+        "Fade in title text at center",
+        "Hold for 3 seconds",
+        "Fade out elements"
+      ],
+      "timing": "30-35 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Capsule descending through atmosphere with heat shield glowing, preparing for landing."
+    },
+    {
+      "scene_number": 8,
+      "concept": "Summary",
+      "narration": "In summary, rockets work by creating thrust through combustion, propelling payloads into space and beyond. Understanding how they function is key to space exploration and technology advancements.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Conclusion"
+        },
+        {
+          "type": "text",
+          "content": "Summary",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle on left",
+        "Fade in title text at center",
+        "Hold for 3 seconds",
+        "Fade out elements"
+      ],
+      "timing": "35-40 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Composite shot showing a launched rocket, space travel, and reentry, ending with Earth in view."
+    }
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "topic": "Heap Sort",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to Heap Sort",
+      "narration": "Heap Sort is a widely used sorting algorithm based on the binary heap data structure. It efficiently sorts elements in O(n log n) time.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "Heap Sort Title Card"
+        },
+        {
+          "type": "text",
+          "content": "Heap Sort",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in the title text",
+        "Hold for 3 seconds",
+        "Fade out the title card"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animated title card with graphics of heaps"
+    },
+    {
+      "scene_number": 2,
+      "concept": "What is a Heap?",
+      "narration": "A heap is a special tree-based data structure satisfying the heap property. In a max heap, for any given node, the value of that node is greater than or equal to the values of its children.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "circle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1,
+          "position": "left",
+          "label": "Heap Tree Illustration"
+        },
+        {
+          "type": "circle",
+          "color": "#50E3C2",
+          "width": 0.8,
+          "height": 0.8,
+          "position": "top",
+          "label": "Node A"
+        },
+        {
+          "type": "circle",
+          "color": "#50E3C2",
+          "width": 0.8,
+          "height": 0.8,
+          "position": "bottom left",
+          "label": "Node B"
+        },
+        {
+          "type": "circle",
+          "color": "#50E3C2",
+          "width": 0.8,
+          "height": 0.8,
+          "position": "bottom right",
+          "label": "Node C"
+        },
+        {
+          "type": "arrow",
+          "start": "Node A",
+          "end": "Node B"
+        },
+        {
+          "type": "arrow",
+          "start": "Node A",
+          "end": "Node C"
+        }
+      ],
+      "animation_instructions": [
+        "Display tree structure",
+        "Highlight root node",
+        "Animate arrows showing parent to children relationships"
+      ],
+      "timing": "5-11 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Tree illustration with clear hierarchical structure"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Types of Heaps",
+      "narration": "There are two types of heaps: Max Heap and Min Heap. Max heaps allow parent nodes to be larger, while min heaps allow parent nodes to be smaller than their children.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "circle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 7,
+          "height": 2,
+          "position": "center",
+          "label": "Comparison of Max Heap and Min Heap"
+        },
+        {
+          "type": "circle",
+          "color": "#D0021B",
+          "width": 0.8,
+          "height": 0.8,
+          "position": "top",
+          "label": "Max Heap"
+        },
+        {
+          "type": "circle",
+          "color": "#4A90E2",
+          "width": 0.8,
+          "height": 0.8,
+          "position": "bottom left",
+          "label": "Min Heap"
+        },
+        {
+          "type": "arrow",
+          "start": "Max Heap",
+          "end": "Min Heap"
+        }
+      ],
+      "animation_instructions": [
+        "Display side-by-side comparison",
+        "Label each heap type",
+        "Animate directional arrows highlighting differences"
+      ],
+      "timing": "11-17 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Side-by-side diagrams of max heap and min heap"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Heap Sort Overview",
+      "narration": "Heap Sort consists of two main phases: building a heap from the input data and then repeatedly extracting the maximum element.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "flowchart"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "Heap Sort Phases"
+        },
+        {
+          "type": "text",
+          "content": "Build Heap -> Extract Max",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Show flowchart with two main phases",
+        "Animate arrows from 'Build Heap' to 'Extract Max'",
+        "Highlight the flow from input data to sorted output"
+      ],
+      "timing": "17-23 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Flowchart illustrating Heap Sort phases"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Building a Max Heap",
+      "narration": "The first step is to convert the array into a max heap. This can be done using a bottom-up approach.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "Array to Max Heap"
+        },
+        {
+          "type": "arrow",
+          "start": "Array elements",
+          "end": "Heap structure"
+        }
+      ],
+      "animation_instructions": [
+        "Illustrate array transforming level by level into a max heap",
+        "Animate bottom-up adjustments with arrows",
+        "Show sorted heap formation step-by-step"
+      ],
+      "timing": "23-29 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animation of array elements converting into a heap"
+    },
+    {
+      "scene_number": 6,
+      "concept": "Heapify Function",
+      "narration": "The heapify function ensures the subtree rooted at a node satisfies the heap property. It recursively checks and swaps nodes as needed.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "circle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1.5,
+          "position": "center",
+          "label": "Heapify Process"
+        },
+        {
+          "type": "circle",
+          "color": "#50E3C2",
+          "width": 0.8,
+          "height": 0.8,
+          "position": "top",
+          "label": "Node to Check"
+        },
+        {
+          "type": "arrow",
+          "start": "Node to Check",
+          "end": "Child Nodes"
+        }
+      ],
+      "animation_instructions": [
+        "Highlight node being heapified",
+        "Show recursive checking and swapping",
+        "Visual indicators of swaps occurring"
+      ],
+      "timing": "29-35 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Diagram demonstrating recursive heapify"
+    },
+    {
+      "scene_number": 7,
+      "concept": "Extracting Maximum",
+      "narration": "Once the max heap is built, the maximum element is at the root. We swap it with the last element and reduce the heap size.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "Swap Root with Last"
+        },
+        {
+          "type": "arrow",
+          "start": "Root",
+          "end": "Last Element"
+        }
+      ],
+      "animation_instructions": [
+        "Animate swapping root with last element",
+        "Show heap size reduction",
+        "Highlight the root after swap"
+      ],
+      "timing": "35-41 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animation of root swap at heap's top"
+    },
+    {
+      "scene_number": 8,
+      "concept": "Restoring Heap Order",
+      "narration": "After extracting the maximum, we call heapify on the root to restore the heap order.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "circle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1.5,
+          "position": "center",
+          "label": "Heapify After Extraction"
+        },
+        {
+          "type": "circle",
+          "color": "#50E3C2",
+          "width": 0.8,
+          "height": 0.8,
+          "position": "top",
+          "label": "Root Node"
+        }
+      ],
+      "animation_instructions": [
+        "Highlight root before heapify",
+        "Animate heapify process restoring order",
+        "Visual indicators showing swaps"
+      ],
+      "timing": "41-47 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Heapify process visualized after extraction"
+    },
+    {
+      "scene_number": 9,
+      "concept": "Repeating Process",
+      "narration": "This process of extracting the maximum and restoring the heap continues until the heap size is reduced to one.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "Repeated Extraction"
+        },
+        {
+          "type": "arrow",
+          "start": "Extract and heapify",
+          "end": "Next iteration"
+        }
+      ],
+      "animation_instructions": [
+        "Loop visualization showing multiple extraction and heapify cycles",
+        "Gradually reduce heap size",
+        "Highlight each iteration"
+      ],
+      "timing": "47-53 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Sequential heap extractions animation"
+    },
+    {
+      "scene_number": 10,
+      "concept": "Time Complexity",
+      "narration": "Heap Sort has a time complexity of O(n log n) for all cases, making it efficient even for large datasets.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "flowchart",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "Time Complexity Chart"
+        },
+        {
+          "type": "text",
+          "content": "O(n log n)",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Display graph comparing complexities",
+        "Highlight O(n log n)",
+        "Compare with other algorithms"
+      ],
+      "timing": "53-59 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Graph comparing sorting algorithms"
+    },
+    {
+      "scene_number": 11,
+      "concept": "Space Complexity",
+      "narration": "Heap Sort is an in-place sorting algorithm, requiring O(1) additional space for the sorted output.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "memory icon"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "In-place Sorting"
+        },
+        {
+          "type": "memory icon",
+          "color": "#D0021B",
+          "width": 1,
+          "height": 1,
+          "position": "bottom right",
+          "label": "O(1) Space"
+        }
+      ],
+      "animation_instructions": [
+        "Illustrate memory usage in heap sorting",
+        "Show in-place operation without extra buffer",
+        "Emphasize O(1) space"
+      ],
+      "timing": "59-65 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Memory illustration demonstrating in-place sorting"
+    },
+    {
+      "scene_number": 12,
+      "concept": "Advantages of Heap Sort",
+      "narration": "Heap Sort is not recursive and has a predictable runtime, making it suitable for real-time applications.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "list",
+        "icons"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 1.5,
+          "position": "center",
+          "label": "Advantages"
+        },
+        {
+          "type": "list",
+          "content": [
+            "In-place",
+            "Predictable runtime",
+            "Suitable for real-time"
+          ]
+        },
+        {
+          "type": "icon",
+          "name": "check",
+          "color": "#7ED321",
+          "position": "left"
+        }
+      ],
+      "animation_instructions": [
+        "Display advantages list",
+        "Populate icons next to each point",
+        "Highlight key benefits"
+      ],
+      "timing": "65-71 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Icons representing stability, in-place operation"
+    },
+    {
+      "scene_number": 13,
+      "concept": "Disadvantages of Heap Sort",
+      "narration": "However, Heap Sort is not a stable sorting algorithm and performs poorly on data that is already sorted.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "list",
+        "icons"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 1.5,
+          "position": "center",
+          "label": "Disadvantages"
+        },
+        {
+          "type": "list",
+          "content": [
+            "Not Stable",
+            "Poor performance on sorted data"
+          ]
+        },
+        {
+          "type": "icon",
+          "name": "warning",
+          "color": "#D0021B",
+          "position": "left"
+        }
+      ],
+      "animation_instructions": [
+        "Display disadvantages list",
+        "Show warning icon",
+        "Highlight limitations"
+      ],
+      "timing": "71-77 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Warning icons with lists of disadvantages"
+    },
+    {
+      "scene_number": 14,
+      "concept": "Applications of Heap Sort",
+      "narration": "Heap Sort is used in various applications, including priority queues and scheduling algorithms.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "icon",
+        "scene"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "Applications"
+        },
+        {
+          "type": "icon",
+          "name": "priority_queue",
+          "color": "#F5A623",
+          "position": "left"
+        },
+        {
+          "type": "icon",
+          "name": "schedule",
+          "color": "#F5A623",
+          "position": "right"
+        }
+      ],
+      "animation_instructions": [
+        "Show scenes of priority queue operation",
+        "Illustrate scheduling activity",
+        "Use icons to represent applications"
+      ],
+      "timing": "77-83 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Icons of priority queues and scheduling"
+    },
+    {
+      "scene_number": 15,
+      "concept": "Heap Sort vs Other Algorithms",
+      "narration": "Compared to Quick Sort and Merge Sort, Heap Sort provides a good balance between speed and resource usage.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "comparison chart"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "Algorithm Comparison"
+        },
+        {
+          "type": "comparison chart",
+          "content": [
+            "Heap Sort: Balanced",
+            "Quick Sort: Fast on average",
+            "Merge Sort: Stable"
+          ]
+        }
+      ],
+      "animation_instructions": [
+        "Display comparison chart",
+        "Highlight Heap Sort's balanced approach",
+        "Animate differences"
+      ],
+      "timing": "83-89 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Comparison chart showing strengths and weaknesses"
+    },
+    {
+      "scene_number": 16,
+      "concept": "Conclusion",
+      "narration": "In summary, Heap Sort is a robust sorting algorithm worth considering for various computing tasks.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 2,
+          "position": "center",
+          "label": "Summary & Call to Action"
+        },
+        {
+          "type": "text",
+          "content": "Learn more about Heap Sort!",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in summary text",
+        "Highlight key points",
+        "Encourage viewers to explore further"
+      ],
+      "timing": "89-94 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Closing scene with summary and call to action"
+    }
+  ]
+}

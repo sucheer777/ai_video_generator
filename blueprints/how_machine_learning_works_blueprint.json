@@ -1,0 +1,230 @@
+{
+  "topic": "how machine learning works",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Brief concept",
+      "narration": "Machine learning is a branch of artificial intelligence that enables computers to learn from data and improve over time. It allows machines to automatically learn from experience and make predictions or decisions based on the data they receive. This foundational aspect is crucial as it sets the stage for understanding how data drives the learning process.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Computer"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "right",
+          "label": "Data Flow"
+        },
+        {
+          "type": "text",
+          "content": "How Machine Learning Works",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Slide computer rectangle in from left",
+        "Slide data flow rectangle in from right",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, slide_in, fade_out",
+      "asset_prompts": "Clean title card with dark background"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Data collection",
+      "narration": "It all starts with data. Machine learning systems need large amounts of data to identify patterns. This data can come from various sources such as images, text, and numerical values. The more diverse and abundant the data, the better the machine learning model can learn and adapt to different scenarios.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "center",
+          "label": "Data Sources"
+        },
+        {
+          "type": "text",
+          "content": "Collecting Data",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Drop down data sources rectangle from above",
+        "Pulsate rectangle to indicate activity",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "5-10 seconds",
+      "transitions": "fade_in, drop_down, fade_out",
+      "asset_prompts": "Visual representation of data sources"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Training the model",
+      "narration": "Next, we train a model using this data. The model learns to recognize patterns and make predictions. This involves feeding the collected data into algorithms that process the information and adjust the model according to the identified patterns. Training is an iterative process that refines the model's accuracy.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Training Data"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "right",
+          "label": "Model"
+        },
+        {
+          "type": "text",
+          "content": "Training the Model",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Slide training data rectangle in from left",
+        "Slide model rectangle in from right",
+        "Draw arrows indicating data flow between rectangles",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "10-15 seconds",
+      "transitions": "fade_in, slide_in, fade_out",
+      "asset_prompts": "Flowchart showing model training process"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Making predictions",
+      "narration": "Once trained, the model can make predictions on new, unseen data based on what it learned. This is where the power of machine learning comes into play, as it utilizes the patterns recognized during training to provide insights and forecasts. The ability to predict outcomes is one of the primary benefits of machine learning.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Trained Model"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "right",
+          "label": "New Data"
+        },
+        {
+          "type": "text",
+          "content": "Making Predictions",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Slide trained model rectangle in from left",
+        "Slide new data rectangle in from right",
+        "Show results appearing below the rectangles as predictions",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "15-20 seconds",
+      "transitions": "fade_in, slide_in, fade_out",
+      "asset_prompts": "Visuals showing prediction outputs"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Continuous improvement",
+      "narration": "Finally, as more data comes in, the model can be updated, improving its accuracy over time. This continuous feedback loop ensures that the model remains relevant and effective, adapting to new trends and information. The process of ongoing learning is vital for maintaining high performance in machine learning applications.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "center",
+          "label": "Updated Model"
+        },
+        {
+          "type": "text",
+          "content": "Continuous Improvement",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "bottom",
+          "label": "Accuracy Bar Graph"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Drop updated model rectangle from above",
+        "Animate accuracy bar graph growing upwards",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "20-25 seconds",
+      "transitions": "fade_in, drop_down, fade_out",
+      "asset_prompts": "Animation showing accuracy improvement"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "topic": "explain nlp",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to NLP",
+      "narration": "Natural Language Processing, or NLP, helps computers understand human language.",
+      "visual": "Animated text of 'NLP' with a computer and speech bubbles around it."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Text analysis",
+      "narration": "NLP allows computers to read and analyze text, like identifying words and their meanings.",
+      "visual": "A document with highlighted words, arrows pointing to definitions."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Understanding context",
+      "narration": "It helps computers understand context and the overall meaning of sentences.",
+      "visual": "Sentence appears with highlighted keywords and a thinking cloud above a robot."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Applications",
+      "narration": "NLP is used in chatbots, translation tools, and voice assistants to communicate with us.",
+      "visual": "Icons of a chatbot, translation app, and smart speaker."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Summary",
+      "narration": "Overall, NLP helps computers understand and work with human language more easily.",
+      "visual": "A friendly robot holding a speech bubble with text: 'Understanding Human Language.'"
+    }
+  ]
+}

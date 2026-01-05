@@ -1,0 +1,217 @@
+{
+  "topic": "how sql injection works",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Brief concept",
+      "narration": "SQL injection is a technique used by attackers to manipulate databases through vulnerable inputs. It allows unauthorized access or data manipulation.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Database"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 1,
+          "position": "center",
+          "label": "Lock"
+        },
+        {
+          "type": "text",
+          "content": "SQL Injection",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in Database rectangle on left",
+        "Animate Lock rectangle unlocking",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Graphic showing a database icon with a lock being unlocked."
+    },
+    {
+      "scene_number": 2,
+      "concept": "How it starts",
+      "narration": "Attackers often start by entering malicious SQL code into input fields on a website, like login forms.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1,
+          "position": "center",
+          "label": "Login Form"
+        },
+        {
+          "type": "text",
+          "content": "Malicious SQL Code",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in Login Form rectangle at center",
+        "Animate text of Malicious SQL Code typing in",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Screen recording of a web login form."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Exploiting vulnerabilities",
+      "narration": "If the website's code doesn't properly validate this input, it can execute harmful commands directly on the database.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Input Field"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 1,
+          "position": "right",
+          "label": "Database"
+        },
+        {
+          "type": "text",
+          "content": "'DROP TABLE'",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in Input Field rectangle on left",
+        "Show text of SQL command appearing",
+        "Animate arrow from Input Field to Database",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animation of SQL commands being sent to the backend database."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Consequences",
+      "narration": "This can lead to data theft, loss of sensitive information, or even complete control over the database.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Stolen Data"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 1,
+          "position": "right",
+          "label": "Attacker"
+        },
+        {
+          "type": "text",
+          "content": "Warning!",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in Stolen Data rectangle on left",
+        "Animate data transferring to Attacker rectangle",
+        "Show Warning! text appearing",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Visual representation of stolen data being transferred."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Prevention",
+      "narration": "To protect against SQL injection, always use prepared statements and parameterized queries for database interactions.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1,
+          "position": "center",
+          "label": "Secure Coding Practices"
+        },
+        {
+          "type": "text",
+          "content": "Prepared Statements",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in Secure Coding Practices rectangle at center",
+        "Show Prepared Statements text appearing",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Illustration of secure coding practices."
+    }
+  ]
+}

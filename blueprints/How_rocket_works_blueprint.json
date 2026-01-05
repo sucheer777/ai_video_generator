@@ -4,7 +4,9 @@
   "storyboard": [
     {
       "scene_number": 1,
-      "duration": 7,
+      "concept": "Brief concept of rockets",
+      "narration": "Rockets are powerful vehicles that use thrust to propel themselves into space. But how do they work?",
+      "duration": 5,
       "visual_elements": [
         "rectangle",
         "text",
@@ -14,87 +16,87 @@
         {
           "type": "rectangle",
           "color": "#4A90E2",
-          "width": 2,
-          "height": 1.5,
+          "width": 4,
+          "height": 2,
+          "position": "bottom",
+          "label": "Launch Pad"
+        },
+        {
+          "type": "text",
+          "content": "How Rockets Work",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "arrow",
+          "from": "launch pad",
+          "to": "rocket lifting off",
+          "color": "#FFFFFF"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Animate rocket lifting off from launch pad with upward movement",
+        "Overlay 'How Rockets Work' label on screen",
+        "Hold for 3 seconds",
+        "Fade out elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, move_up, fade_out",
+      "asset_prompts": "Simple launch scene with clear labels"
+    },
+    {
+      "scene_number": 2,
+      "concept": "The principle of thrust",
+      "narration": "Rockets operate on Newton's third law: for every action, there's an equal and opposite reaction.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "arrow",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
           "position": "center",
           "label": "Rocket"
         },
         {
-          "type": "text",
-          "content": "Rocket Propulsion",
-          "font_size": 36,
+          "type": "arrow",
+          "from": "rocket bottom",
+          "to": "ground",
           "color": "#FFFFFF",
-          "position": "top"
-        },
-        {
-          "type": "text",
-          "content": "Action and Reaction",
-          "font_size": 24,
-          "color": "#FFFFFF",
-          "position": "bottom"
+          "label": "Action: exhaust gases down"
         },
         {
           "type": "arrow",
-          "color": "#F5A623",
-          "direction": "down",
-          "position": "center"
-        }
-      ],
-      "animation_instructions": [
-        "Fade in title text at top",
-        "Show rocket rectangle in center with downward arrow",
-        "Display explanation text at bottom",
-        "Hold for 5 seconds",
-        "Fade out all elements"
-      ],
-      "timing": "0-7 seconds",
-      "transitions": "fade_in, fade_out",
-      "asset_prompts": "Clean animation of a rocket showing propulsion"
-    },
-    {
-      "scene_number": 2,
-      "duration": 7,
-      "visual_elements": [
-        "rectangle",
-        "text",
-        "arrow"
-      ],
-      "element_list": [
-        {
-          "type": "rectangle",
-          "color": "#4A90E2",
-          "width": 2,
-          "height": 1.5,
-          "position": "center",
-          "label": "Thrust Force"
-        },
-        {
-          "type": "text",
-          "content": "Thrust Force",
-          "font_size": 36,
+          "from": "ground",
+          "to": "rocket",
           "color": "#FFFFFF",
-          "position": "top"
-        },
-        {
-          "type": "arrow",
-          "color": "#F5A623",
-          "direction": "up",
-          "position": "center"
+          "label": "Reaction: rocket moves up"
         }
       ],
       "animation_instructions": [
-        "Fade in title text at top",
-        "Show thrust force rectangle in center with upward arrow",
-        "Hold for 5 seconds",
-        "Fade out all elements"
+        "Display rocket in the middle of scene",
+        "Animate downward arrow to show exhaust gases being pushed down",
+        "Simultaneously, animate upward arrow indicating rocket's response",
+        "Add labels explaining action and reaction forces",
+        "Hold for 3 seconds",
+        "Fade out"
       ],
-      "timing": "7-14 seconds",
-      "transitions": "fade_in, fade_out",
-      "asset_prompts": "Graphical representation of thrust force"
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, arrows_move, fade_out",
+      "asset_prompts": "Flowchart showing Newton's third law with arrows"
     },
     {
       "scene_number": 3,
-      "duration": 7,
+      "concept": "Rocket fuel types",
+      "narration": "Rockets use various types of fuel, including liquid fuels and solid propellants, to generate thrust.",
+      "duration": 5,
       "visual_elements": [
         "rectangle",
         "text",
@@ -105,83 +107,145 @@
           "type": "rectangle",
           "color": "#4A90E2",
           "width": 2,
-          "height": 1.5,
-          "position": "center",
-          "label": "Fuel Types"
+          "height": 1,
+          "position": "left",
+          "label": "Liquid Fuel Tank"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "right",
+          "label": "Solid Rocket Booster"
         },
         {
           "type": "text",
-          "content": "Types of Rocket Fuel",
+          "content": "Fuel Types",
           "font_size": 36,
           "color": "#FFFFFF",
           "position": "top"
         },
         {
-          "type": "text",
-          "content": "Solid vs Liquid",
-          "font_size": 24,
-          "color": "#FFFFFF",
-          "position": "bottom"
+          "type": "arrow",
+          "from": "liquid fuel tank",
+          "to": "rocket engine",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "arrow",
+          "from": "solid booster",
+          "to": "rocket engine",
+          "color": "#FFFFFF"
         }
       ],
       "animation_instructions": [
-        "Fade in title text at top",
-        "Show fuel types rectangle in center",
-        "Display comparison text at bottom",
-        "Hold for 5 seconds",
-        "Fade out all elements"
+        "Display side-by-side tanks labeled 'Liquid Fuel' and 'Solid Propellant'",
+        "Animate arrows pointing toward rocket engine to illustrate fuel flow",
+        "Add labels explaining each fuel type briefly",
+        "Hold for 3 seconds",
+        "Fade out"
       ],
-      "timing": "14-21 seconds",
-      "transitions": "fade_in, fade_out",
-      "asset_prompts": "Comparison chart of solid vs liquid fuel"
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, arrows_blink, fade_out",
+      "asset_prompts": "Comparison layout of fuel types with labels"
     },
     {
       "scene_number": 4,
-      "duration": 7,
+      "concept": "Combustion process",
+      "narration": "Inside the rocket, fuel combusts in the combustion chamber, producing hot gases.",
+      "duration": 5,
       "visual_elements": [
         "rectangle",
-        "text",
-        "arrow"
+        "fire",
+        "smoke"
       ],
       "element_list": [
         {
           "type": "rectangle",
           "color": "#4A90E2",
           "width": 2,
-          "height": 1.5,
+          "height": 1,
           "position": "center",
-          "label": "Aerodynamics"
+          "label": "Combustion Chamber"
         },
         {
-          "type": "text",
-          "content": "Aerodynamics",
-          "font_size": 36,
-          "color": "#FFFFFF",
-          "position": "top"
+          "type": "fire",
+          "color": "#FF4500",
+          "position": "inside chamber",
+          "size": "medium"
         },
         {
-          "type": "arrow",
-          "color": "#F5A623",
-          "direction": "flow",
-          "position": "center"
+          "type": "smoke",
+          "color": "#AAAAAA",
+          "position": "around chamber",
+          "size": "large"
         }
       ],
       "animation_instructions": [
-        "Fade in title text at top",
-        "Show aerodynamics rectangle in center with airflow arrows",
-        "Hold for 5 seconds",
-        "Fade out all elements"
+        "Zoom in on combustion chamber",
+        "Animate flames rising inside chamber",
+        "Add smoke visuals billowing outward",
+        "Hold for 3 seconds",
+        "Fade out"
       ],
-      "timing": "21-28 seconds",
-      "transitions": "fade_in, fade_out",
-      "asset_prompts": "Illustration of aerodynamic design"
+      "timing": "0-5 seconds",
+      "transitions": "zoom_in, flame_burn, fade_out",
+      "asset_prompts": "Close-up of engine combustion with fire and smoke"
     },
     {
       "scene_number": 5,
-      "duration": 7,
+      "concept": "Nozzle and exhaust",
+      "narration": "The hot gases expand and accelerate through the rocket nozzle, creating high-speed exhaust.",
+      "duration": 5,
       "visual_elements": [
         "rectangle",
-        "text",
+        "arrow",
+        "cloud"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "center",
+          "label": "Rocket Nozzle"
+        },
+        {
+          "type": "arrow",
+          "from": "combustion chamber",
+          "to": "nozzle exit",
+          "color": "#FFFFFF",
+          "label": "Hot gases flow"
+        },
+        {
+          "type": "cloud",
+          "color": "#BBBBBB",
+          "position": "exit of nozzle",
+          "size": "large",
+          "label": "Exhaust clouds"
+        }
+      ],
+      "animation_instructions": [
+        "Animate gases flowing from chamber through nozzle with arrows",
+        "Show acceleration of gases through nozzle",
+        "Illustrate exhaust clouds ejecting outward",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "gases_flow, exhaust_emit, fade_out",
+      "asset_prompts": "Flow of hot gases through nozzle with clouds"
+    },
+    {
+      "scene_number": 6,
+      "concept": "Stages of a rocket",
+      "narration": "Many rockets have multiple stages, which drop away when their fuel is expended, reducing weight.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "line",
         "arrow"
       ],
       "element_list": [
@@ -189,33 +253,136 @@
           "type": "rectangle",
           "color": "#4A90E2",
           "width": 2,
-          "height": 1.5,
-          "position": "center",
-          "label": "Multi-Stage"
+          "height": 3,
+          "position": "bottom",
+          "label": "First Stage"
         },
         {
-          "type": "text",
-          "content": "Multi-Stage Rockets",
-          "font_size": 36,
+          "type": "rectangle",
+          "color": "#7ED321",
+          "width": 2,
+          "height": 3,
+          "position": "top",
+          "label": "Second Stage"
+        },
+        {
+          "type": "line",
           "color": "#FFFFFF",
-          "position": "top"
+          "position": "between stages",
+          "label": "Separation"
         },
         {
           "type": "arrow",
-          "color": "#F5A623",
-          "direction": "up",
-          "position": "center"
+          "from": "bottom to top",
+          "label": "Stage separation",
+          "color": "#FFFFFF"
         }
       ],
       "animation_instructions": [
-        "Fade in title text at top",
-        "Show multi-stage rectangle in center with upward arrow",
-        "Hold for 5 seconds",
-        "Fade out all elements"
+        "Show rocket with multiple stages attached",
+        "Animate separation line and stages dropping away",
+        "Highlight how stages fall off as fuel ends",
+        "Hold for 3 seconds",
+        "Fade out"
       ],
-      "timing": "28-35 seconds",
-      "transitions": "fade_in, fade_out",
-      "asset_prompts": "Animation of multi-stage rocket dropping stages"
+      "timing": "0-6 seconds",
+      "transitions": "separate_stages, fade_out",
+      "asset_prompts": "Illustration of stacked rocket stages separating"
+    },
+    {
+      "scene_number": 7,
+      "concept": "Guidance systems",
+      "narration": "Rockets are equipped with guidance systems to navigate their flight path accurately.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "circle",
+        "line"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "center",
+          "label": "Rocket with Guidance System"
+        },
+        {
+          "type": "circle",
+          "color": "#FFFFFF",
+          "position": "inside rectangle",
+          "label": "Onboard Computer"
+        },
+        {
+          "type": "line",
+          "color": "#FFFFFF",
+          "from": "computer to sensors",
+          "label": "Sensors & Gyroscopes"
+        }
+      ],
+      "animation_instructions": [
+        "Display rocket with guidance components",
+        "Illustrate lines connecting computer to sensors",
+        "Animate trajectory lines adjusting to simulate navigation corrections",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "draw_lines, adjust_trajectory, fade_out",
+      "asset_prompts": "Simplified guidance system with computer and sensors"
+    },
+    {
+      "scene_number": 8,
+      "concept": "Reaching space",
+      "narration": "Once the rocket escapes Earth's gravity, it can deploy satellites or crewed missions into space.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "circle",
+        "line"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "bottom",
+          "label": "Earth"
+        },
+        {
+          "type": "rectangle",
+          "color": "#FFFFFF",
+          "width": 1,
+          "height": 1.5,
+          "position": "above",
+          "label": "Rocket in space"
+        },
+        {
+          "type": "circle",
+          "color": "#FFD700",
+          "position": "adjacent to rocket",
+          "label": "Satellite"
+        },
+        {
+          "type": "line",
+          "color": "#FFFFFF",
+          "from": "rocket to satellite",
+          "label": "Deployment"
+        }
+      ],
+      "animation_instructions": [
+        "Show Earth in background, rocket ascending",
+        "Animate rocket reaching space with stars",
+        "Display satellite deploying from rocket",
+        "Highlight satellite in orbit",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "launch, deploy_satellite, fade_out",
+      "asset_prompts": "Space scene with Earth, rocket, and satellite deployment"
     }
   ]
 }

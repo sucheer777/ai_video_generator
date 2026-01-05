@@ -1,0 +1,302 @@
+{
+  "topic": "perceptron model",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Brief concept",
+      "narration": "The perceptron is the simplest type of artificial neural network, mimicking the way human neurons process information.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Perceptron Model"
+        },
+        {
+          "type": "text",
+          "content": "The perceptron is the simplest type of artificial neural network.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle from left",
+        "Fade in text from bottom",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animated brain with neural connections lighting up"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Structure of a Perceptron",
+      "narration": "A perceptron consists of input nodes, weights, a bias, and an activation function. Let's break it down.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Structure"
+        },
+        {
+          "type": "text",
+          "content": "A perceptron has input nodes, weights, bias, and an activation function.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle from left",
+        "Slide in text from bottom",
+        "Hold for 4 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, slide_in, fade_out",
+      "asset_prompts": "Labeled diagram of a perceptron structure"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Inputs and Weights",
+      "narration": "Each input node represents a feature of the data, and weights determine the importance of each feature.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Inputs & Weights"
+        },
+        {
+          "type": "text",
+          "content": "Input nodes represent features, and weights represent their importance.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle from left",
+        "Zoom in text from background",
+        "Hold for 4 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, zoom_in, fade_out",
+      "asset_prompts": "Close-up of input nodes and weights"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Bias",
+      "narration": "The bias allows the model to shift the decision boundary, improving classification accuracy.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Bias"
+        },
+        {
+          "type": "text",
+          "content": "Bias shifts the decision boundary to enhance classification.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle from left",
+        "Slide in text from bottom",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, slide_in, fade_out",
+      "asset_prompts": "Illustration of decision boundaries"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Activation Function",
+      "narration": "The activation function processes weighted inputs and determines the output of the perceptron.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Activation Function"
+        },
+        {
+          "type": "text",
+          "content": "Activation function processes inputs and generates output.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle from left",
+        "Pop in text from center",
+        "Hold for 4 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, pop_in, fade_out",
+      "asset_prompts": "Graphical representation of activation functions"
+    },
+    {
+      "scene_number": 6,
+      "concept": "Learning Process",
+      "narration": "During training, the perceptron adjusts weights based on errors using the perceptron learning rule.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Learning Process"
+        },
+        {
+          "type": "text",
+          "content": "Weights are adjusted based on errors during training.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle from left",
+        "Typewriter effect on text",
+        "Hold for 4 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, typewriter_effect, fade_out",
+      "asset_prompts": "Animation showing weight adjustments over iterations"
+    },
+    {
+      "scene_number": 7,
+      "concept": "Applications",
+      "narration": "Perceptrons can be used for binary classification tasks, such as spam detection or image recognition.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Applications"
+        },
+        {
+          "type": "text",
+          "content": "Used for tasks like spam detection and image recognition.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle from left",
+        "Rush in text from bottom",
+        "Hold for 4 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, rush_in, fade_out",
+      "asset_prompts": "Quick clips showing applications in action"
+    },
+    {
+      "scene_number": 8,
+      "concept": "Limitations",
+      "narration": "However, perceptrons are limited to linearly separable data, prompting the development of more complex networks.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Limitations"
+        },
+        {
+          "type": "text",
+          "content": "Perceptrons are limited to linear data, leading to complex networks.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle from left",
+        "Drop in text from top",
+        "Hold for 4 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, drop_in, fade_out",
+      "asset_prompts": "Comparison of linear vs non-linear datasets"
+    }
+  ]
+}

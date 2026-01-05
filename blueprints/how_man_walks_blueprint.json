@@ -1,0 +1,247 @@
+{
+  "topic": "how man walks",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "The Basics of Walking",
+      "narration": "Walking is a rhythmic activity involving the coordinated movement of legs and arms. It is a fundamental form of locomotion that humans use to move from one place to another. This scene introduces the viewer to the basic mechanics of human walking, emphasizing how limb movement is synchronized to create a steady gait.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1.5,
+          "position": "bottom",
+          "label": "Walking Mechanism"
+        },
+        {
+          "type": "text",
+          "content": "The Basics of Walking",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "arrow",
+          "from": "rectangle",
+          "to": "text",
+          "color": "#FFFFFF"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Display animated diagram of a person starting to walk with limb movements highlighted",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Simplified walking animation with limb motion emphasis"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Phases of Walking",
+      "narration": "Walking consists of two main phases: the stance phase and the swing phase. During the stance phase, the foot is supporting the body's weight, while in the swing phase, the foot moves forward in preparation for the next step. Each leg alternates between these support and movement stages, creating a continuous walking cycle.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow",
+        "split"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#F5A623",
+          "width": 2.5,
+          "height": 1.5,
+          "position": "left",
+          "label": "Stance Phase"
+        },
+        {
+          "type": "rectangle",
+          "color": "#F5A623",
+          "width": 2.5,
+          "height": 1.5,
+          "position": "right",
+          "label": "Swing Phase"
+        },
+        {
+          "type": "text",
+          "content": "Phases of Walking",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "arrow",
+          "from": "left",
+          "to": "right",
+          "color": "#FFFFFF"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title and split screen",
+        "Animate arrows illustrating the transition between stance and swing for each leg",
+        "Highlight the alternating support in each phase",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "5-10 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Flowchart showing phases with alternating leg support"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Foot Placement",
+      "narration": "Proper foot placement is essential for maintaining balance and stability during walking. Typically, the heel strikes the ground first, providing a stable base, followed by the rest of the foot as the foot rolls forward. This sequence helps absorb shock and ensures efficient movement.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "bottom",
+          "label": "Foot Contact"
+        },
+        {
+          "type": "text",
+          "content": "Foot Placement",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "arrow",
+          "from": "rectangle",
+          "to": "text",
+          "color": "#FFFFFF"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title",
+        "Animate close-up of foot contact, heel striking then rolling forward",
+        "Highlight the sequence with arrows",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "10-15 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Sequential foot placement with emphasis on heel strike"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Role of Muscles",
+      "narration": "Many muscles in the legs, hips, and core work together to propel the body forward during walking. Key muscles such as the quadriceps at the front of the thigh and the calf muscles in the lower leg contract rhythmically to generate movement and maintain momentum.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow",
+        "highlight"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#F5A623",
+          "width": 3,
+          "height": 1.5,
+          "position": "center",
+          "label": "Muscle Activation"
+        },
+        {
+          "type": "text",
+          "content": "Role of Muscles",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "arrow",
+          "from": "rectangle",
+          "to": "highlight",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "highlight",
+          "target": "muscles diagram",
+          "color": "#4A90E2"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in muscle diagram",
+        "Animate contraction and relaxation of key muscles with highlighting",
+        "Label muscles (quadriceps, calves)",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "15-20 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Diagram showing muscles engaged during walking"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Balance and Coordination",
+      "narration": "Maintaining balance while walking involves sensory feedback from the inner ear and proprioception. The inner ear helps detect head movement and position, coordinating with visual and muscle feedback to prevent falls and keep movements stable.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow",
+        "circular"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1.5,
+          "position": "bottom",
+          "label": "Balance System"
+        },
+        {
+          "type": "text",
+          "content": "Balance and Coordination",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "arrow",
+          "from": "rectangle",
+          "to": "circular",
+          "color": "#FFFFFF"
+        },
+        {
+          "type": "circular",
+          "label": "Inner Ear",
+          "color": "#F5A623",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title",
+        "Animate inner ear circle with signals flowing to body movement",
+        "Show connection between inner ear and body balance",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "20-25 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Flowchart showing sensory feedback and inner ear connection"
+    }
+  ]
+}

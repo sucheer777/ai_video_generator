@@ -1,0 +1,53 @@
+{
+  "topic": "How Rockets Work",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to Rockets",
+      "narration": "Rockets are powerful vehicles that travel beyond Earth’s atmosphere by using controlled explosions.",
+      "visual": "Animation of a rocket standing on a launch pad with Earth in the background, inviting viewers into space exploration."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Rocket Components",
+      "narration": "A typical rocket has three main parts: the engines, fuel tanks, and payload at the top.",
+      "visual": "Detailed labeled diagram of a rocket highlighting the engines, fuel tanks, and the payload section."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Fuel and Combustion",
+      "narration": "Rocket engines burn fuel and oxidizer to produce hot gases that rapidly expand and create thrust.",
+      "visual": "Close-up animation showing fuel and oxidizer mixing, igniting, and producing high-pressure gases."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Thrust Generation",
+      "narration": "According to Newton's Third Law, the expulsion of gases downward pushes the rocket upward with equal force.",
+      "visual": "Illustration of gases being expelled downward, with arrows showing the resulting upward thrust."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Overcoming Gravity",
+      "narration": "The rocket must generate enough thrust to counteract Earth's gravity and lift off.",
+      "visual": "Rocket lifting off from the launch pad, rising steadily with a trail of smoke and flame."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Space Travel",
+      "narration": "Once in space, rockets use smaller engines or thrusters to maneuver and change direction.",
+      "visual": "Rocket in space adjusting its orientation with small thrusters firing, demonstrating maneuvering."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Reentry and Landing",
+      "narration": "After mission completion, rockets or capsules re-enter Earth's atmosphere, using heat shields for protection.",
+      "visual": "Capsule descending through atmosphere with heat shield glowing, preparing for landing."
+    },
+    {
+      "scene_number": 8,
+      "concept": "Summary",
+      "narration": "In summary, rockets work by creating thrust through combustion, propelling payloads into space and beyond.",
+      "visual": "Composite shot showing a launched rocket, space travel, and reentry, ending with Earth in view."
+    }
+  ]
+}

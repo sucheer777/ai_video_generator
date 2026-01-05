@@ -1,0 +1,314 @@
+{
+  "topic": "how Perceptron Model",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to Perceptron",
+      "narration": "The perceptron is a simple algorithm used for binary classification in machine learning. It serves as the basic building block of more complex neural networks and helps in making decisions based on input data.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1,
+          "position": "center",
+          "label": "Perceptron"
+        },
+        {
+          "type": "text",
+          "content": "The perceptron is a simple algorithm used for binary classification in machine learning.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle at center",
+        "Fade in text at bottom",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Clean title card with dark background"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Input features and weights",
+      "narration": "It takes multiple input features, each with associated weights that determine their importance. These weights are crucial as they influence how much each input feature contributes to the final decision made by the perceptron.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "arrow",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 1,
+          "position": "left",
+          "label": "X1"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 1,
+          "position": "left",
+          "label": "X2"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 1,
+          "height": 1,
+          "position": "left",
+          "label": "X3"
+        },
+        {
+          "type": "text",
+          "content": "Weights: w1, w2, w3",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in input rectangles from left",
+        "Draw arrows connecting inputs to center",
+        "Fade in text at center",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Display inputs with weights clearly labeled"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Weighted sum calculation",
+      "narration": "The perceptron computes a weighted sum of inputs to decide the output. This involves multiplying each input feature by its corresponding weight, summing these products to produce a single value that drives the decision-making process.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1,
+          "position": "center",
+          "label": "z = w1X1 + w2X2 + ..."
+        },
+        {
+          "type": "text",
+          "content": "Weighted Sum Calculation",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle with equation",
+        "Fade in text below rectangle",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Equation displayed on clean background"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Activation function",
+      "narration": "This sum passes through an activation function, typically a step, to produce the final decision. The activation function plays a critical role in determining whether the perceptron outputs a 0 or a 1 based on the weighted sum.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1,
+          "position": "center",
+          "label": "Activation Function"
+        },
+        {
+          "type": "text",
+          "content": "Output: 0 or 1",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in activation function rectangle",
+        "Fade in output text below",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Activation function representation"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Decision boundary",
+      "narration": "The perceptron finds a decision boundary to separate different classes in the feature space. This boundary is essential for classifying input data into distinct categories, enabling the perceptron to make accurate predictions.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 5,
+          "height": 3,
+          "position": "center",
+          "label": "Decision Boundary"
+        },
+        {
+          "type": "text",
+          "content": "Classes Separated",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in decision boundary rectangle",
+        "Fade in text below",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Graphical representation of decision boundary"
+    },
+    {
+      "scene_number": 6,
+      "concept": "Learning process",
+      "narration": "The perceptron learns by adjusting weights based on errors, improving classification over time. This learning process is iterative, where weights are fine-tuned after each prediction to reduce misclassifications.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1,
+          "position": "center",
+          "label": "Weight Adjustment"
+        },
+        {
+          "type": "text",
+          "content": "Improving Classification",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in weight adjustment rectangle",
+        "Fade in improving classification text below",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Illustration of learning process"
+    },
+    {
+      "scene_number": 7,
+      "concept": "Limitations",
+      "narration": "While effective for linearly separable data, it struggles with complex, non-linear patterns. Understanding these limitations is crucial for recognizing when to use perceptrons versus more advanced models capable of handling such complexities.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 5,
+          "height": 3,
+          "position": "center",
+          "label": "Non-Linear Dataset"
+        },
+        {
+          "type": "text",
+          "content": "Struggles with Complexity",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in non-linear dataset rectangle",
+        "Fade in struggles with complexity text below",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Show complex data points"
+    },
+    {
+      "scene_number": 8,
+      "concept": "Summary",
+      "narration": "The perceptron is a fundamental building block for more advanced neural networks. Its simplicity allows for a clear understanding of the principles of machine learning and serves as a foundation for deeper explorations into artificial intelligence.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1,
+          "position": "center",
+          "label": "Foundation of Deep Learning"
+        },
+        {
+          "type": "text",
+          "content": "Perceptron Overview",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in foundation of deep learning rectangle",
+        "Fade in summary text below",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Conclude with a clear summary"
+    }
+  ]
+}

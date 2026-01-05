@@ -1,0 +1,365 @@
+{
+  "topic": "How Rockets Work",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to Rockets",
+      "narration": "Rockets are vehicles designed to travel beyond Earth's atmosphere using powerful engines and propulsion. This scene introduces viewers to the basic idea of rockets taking off from the ground, emphasizing their purpose and importance in space exploration.",
+      "duration": 5,
+      "visual_elements": ["rectangle", "text", "arrow"],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 3.5",
+          "position": "bottom",
+          "label": "Launchpad"
+        },
+        {
+          "type": "text",
+          "content": "Rockets Travel Beyond Earth's Atmosphere",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "arrow",
+          "from": "launchpad",
+          "to": "rocket",
+          "label": ""
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top",
+        "Animated rocket positioned on launchpad with slight glow",
+        "Arrow pointing upward from launchpad to rocket",
+        "Rocket launches upward with trailing flame effect",
+        "Hold for a moment to emphasize launch"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Background with Earth in distance, animated launch effect"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Rocket Components",
+      "narration": "A rocket consists of layers like the fuel tanks, engines, and payload, working together to reach space. This scene shows close-up illustrations of a rocket's parts labeled: fuel tanks, engines, and payload compartment, highlighting their roles.",
+      "duration": 7,
+      "visual_elements": ["rectangle", "text", "arrow"],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2.5,
+          "position": "center",
+          "label": "Rocket"
+        },
+        {
+          "type": "text",
+          "content": "Fuel Tanks, Engines, Payload",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "arrow",
+          "from": "rocket",
+          "to": "fuel_tank",
+          "label": "Fuel Tank"
+        },
+        {
+          "type": "arrow",
+          "from": "rocket",
+          "to": "engine",
+          "label": "Engine"
+        },
+        {
+          "type": "arrow",
+          "from": "rocket",
+          "to": "payload",
+          "label": "Payload Container"
+        }
+      ],
+      "animation_instructions": [
+        "Highlight each part as labeled",
+        "Zoom in on fuel tanks with labels",
+        "Highlight engines with animation",
+        "Show payload compartment with label",
+        "Panel layout with labels for clarity"
+      ],
+      "timing": "0-7 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Clean detailed schematic of rocket parts, labels clearly visible"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Fuel and Combustion",
+      "narration": "Fuel combines with oxidizer in the engines to produce high-pressure gases through combustion. The scene shows animation of fuel and oxidizer mixing inside the engine, igniting with flames and expanding gases, illustrating the combustion process.",
+      "duration": 6,
+      "visual_elements": ["rectangle", "text", "arrow"],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "center",
+          "label": "Engine"
+        },
+        {
+          "type": "text",
+          "content": "Fuel + Oxidizer = Combustion",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "arrow",
+          "from": "fuel_tank",
+          "to": "engine",
+          "label": ""
+        }
+      ],
+      "animation_instructions": [
+        "Show fuel and oxidizer flowing into engine",
+        "Animate mixing inside engine chamber",
+        "Add flames and gas expansion visuals",
+        "Highlight high-pressure gases pushing outward",
+        "Fade out combustion scene"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, combustion_effect, fade_out",
+      "asset_prompts": "Illustration of flame and gas expansion inside engine chamber"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Thrust Principle",
+      "narration": "According to Newton's third law, the expulsion of gases downward generates upward thrust, propelling the rocket. This scene demonstrates gases shooting out of the engine downward, with arrows indicating the reaction force pushing upward.",
+      "duration": 5,
+      "visual_elements": ["rectangle", "text", "arrow"],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "center",
+          "label": "Rocket"
+        },
+        {
+          "type": "arrow",
+          "from": "engine",
+          "to": "gases",
+          "label": "Gases expelling downward"
+        },
+        {
+          "type": "arrow",
+          "from": "gases",
+          "to": "rocket",
+          "label": "Reaction Force (Thrust)"
+        },
+        {
+          "type": "text",
+          "content": "Gases pushed down, Rocket moves up",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Animate gases shooting downward with arrows",
+        "Show reaction arrow pushing rocket upward",
+        "Highlight Newton's third law concept",
+        "Hold moment of upward movement",
+        "Fade out scene"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Flowchart arrows illustrating action-reaction concept"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Overcoming Gravity",
+      "narration": "The thrust must be greater than gravity and air resistance to lift the rocket off the ground. This scene shows the rocket lifting with arrows indicating gravity and air resistance, while thrust arrows overcome these resistances.",
+      "duration": 6,
+      "visual_elements": ["rectangle", "text", "arrow"],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "bottom",
+          "label": "Rocket"
+        },
+        {
+          "type": "arrow",
+          "from": "rocket",
+          "to": "ground",
+          "label": "Gravity"
+        },
+        {
+          "type": "arrow",
+          "from": "air_resistance",
+          "to": "rocket",
+          "label": "Air Resistance"
+        },
+        {
+          "type": "arrow",
+          "from": "engine",
+          "to": "rocket",
+          "label": "Thrust"
+        },
+        {
+          "type": "text",
+          "content": "Thrust exceeds resistance for lift-off",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Show rocket on ground with resistance arrows",
+        "Animate rocket lifting off, resistance arrows diminish",
+        "Emphasize thrust arrow overcoming gravity and air resistance",
+        "Illustrate rocket moving upward",
+        "Hold scene before transition"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Flowchart showing force vectors during lift-off"
+    },
+    {
+      "scene_number": 6,
+      "concept": "Stages of a Rocket",
+      "narration": "Many rockets use multiple stages that detach as fuel is used up, making ascent more efficient. This scene depicts sequential dropping away of rocket stages and the continuing ascent of the core stage.",
+      "duration": 7,
+      "visual_elements": ["rectangle", "text", "arrow"],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "bottom",
+          "label": "First Stage"
+        },
+        {
+          "type": "rectangle",
+          "color": "#50E3C2",
+          "width": 3,
+          "height": 1.8,
+          "position": "above",
+          "label": "Second Stage"
+        },
+        {
+          "type": "rectangle",
+          "color": "#D0021B",
+          "width": 2,
+          "height": 1.5,
+          "position": "above",
+          "label": "Core Stage"
+        },
+        {
+          "type": "arrow",
+          "from": "first_stage",
+          "to": "second_stage",
+          "label": "Drop"
+        },
+        {
+          "type": "arrow",
+          "from": "second_stage",
+          "to": "core_stage",
+          "label": "Drop"
+        }
+      ],
+      "animation_instructions": [
+        "Sequentially animate stages dropping away as fuel depletes",
+        "Show core stage continuing upward after others detach",
+        "Label each stage during drop",
+        "Highlight efficiency gained through staging",
+        "Fade out stages as rocket ascends"
+      ],
+      "timing": "0-7 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Simplified schematic of multi-stage rocket"
+    },
+    {
+      "scene_number": 7,
+      "concept": "Reaching Orbit",
+      "narration": "Once in space, rockets release payloads or modules to carry out missions beyond Earth's atmosphere. This scene shows a satellite or spacecraft separating from the rocket and successfully achieving orbit around Earth.",
+      "duration": 6,
+      "visual_elements": ["rectangle", "text", "arrow"],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "center",
+          "label": "Satellite"
+        },
+        {
+          "type": "arrow",
+          "from": "rocket",
+          "to": "spacecraft",
+          "label": "Deployment"
+        },
+        {
+          "type": "text",
+          "content": "Releasing payloads into orbit",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Animate spacecraft separating from rocket",
+        "Show orbiting animation around Earth",
+        "Highlight successful deployment",
+        "Add motion trails to emphasize movement",
+        "Hold scene for view clarity"
+      ],
+      "timing": "0-6 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Orbiting Earth with satellite in position"
+    },
+    {
+      "scene_number": 8,
+      "concept": "Conclusion",
+      "narration": "Understanding rocket mechanics helps us explore space and develop new technologies for the future. This final scene features a montage of rockets launching, space missions, and astronauts working in space stations to inspire curiosity and innovation.",
+      "duration": 8,
+      "visual_elements": ["rectangle", "text", "arrow"],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 3.5,
+          "position": "bottom",
+          "label": "Montage Frame"
+        },
+        {
+          "type": "text",
+          "content": "Exploring Space & Future Technologies",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Sequence of rocket launches, space missions, astronauts",
+        "Slow pan across montage images",
+        "Fade in and out images smoothly",
+        "Highlight key moments of exploration",
+        "End with a inspiring quote or call to action"
+      ],
+      "timing": "0-8 seconds",
+      "transitions": "fade_in, pan, fade_out",
+      "asset_prompts": "Collage of space exploration scenes, rockets, astronauts, space stations"
+    }
+  ]
+}

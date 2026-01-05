@@ -1,0 +1,53 @@
+{
+  "topic": "how rocket works",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Brief concept of rockets",
+      "narration": "Rockets are powerful vehicles that use thrust to propel themselves into space. But how do they work?",
+      "visual": "An animation of a rocket lifting off from a launch pad, with a graphic overlay showing the words 'How Rockets Work'."
+    },
+    {
+      "scene_number": 2,
+      "concept": "The principle of thrust",
+      "narration": "Rockets operate on Newton's third law: for every action, there's an equal and opposite reaction.",
+      "visual": "A diagram illustrating Newton's third law, with arrows showing action and reaction forces as a rocket pushes down and moves up."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Rocket fuel types",
+      "narration": "Rockets use various types of fuel, including liquid fuels and solid propellants, to generate thrust.",
+      "visual": "Side-by-side comparisons of a liquid fuel tank and a solid rocket booster, with labels explaining each type."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Combustion process",
+      "narration": "Inside the rocket, fuel combusts in the combustion chamber, producing hot gases.",
+      "visual": "A close-up animation showing the combustion process inside the rocket engine, with flames and smoke visuals."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Nozzle and exhaust",
+      "narration": "The hot gases expand and accelerate through the rocket nozzle, creating high-speed exhaust.",
+      "visual": "Animation of gas flowing through a rocket nozzle, with arrows indicating direction and speed, leading to exhaust clouds."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Stages of a rocket",
+      "narration": "Many rockets have multiple stages, which drop away when their fuel is expended, reducing weight.",
+      "visual": "An animated sequence showing a multi-stage rocket, with stages separating as they reach the end of their fuel."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Guidance systems",
+      "narration": "Rockets are equipped with guidance systems to navigate their flight path accurately.",
+      "visual": "Graphic showing onboard computers, gyroscopes, and sensors, with lines indicating trajectory corrections."
+    },
+    {
+      "scene_number": 8,
+      "concept": "Reaching space",
+      "narration": "Once the rocket escapes Earth's gravity, it can deploy satellites or crewed missions into space.",
+      "visual": "A view of a rocket in space with Earth in the background, deploying a satellite and showing a crew capsule."
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "topic": "how neural networks work",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to neural networks",
+      "narration": "Neural networks are computing systems inspired by the human brain, used for tasks like recognizing images and speech.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2.5,
+          "position": "center",
+          "label": "Neural Network Illustration"
+        },
+        {
+          "type": "text",
+          "content": "Introduction to Neural Networks",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Animate interconnected nodes in brain graphic",
+        "Transition to a simplified neural network diagram",
+        "Hold for 2 seconds",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, transition_to_next_scene, fade_out",
+      "asset_prompts": "Animated brain graphic, neural network diagram"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Neurons and inputs",
+      "narration": "Neural networks consist of neurons that receive inputs, process them, and send outputs to the next layer.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "arrow",
+        "circle"
+      ],
+      "element_list": [
+        {
+          "type": "circle",
+          "color": "#4A90E2",
+          "radius": 0.4,
+          "position": "center",
+          "label": "Neuron"
+        },
+        {
+          "type": "arrow",
+          "direction": "left to right",
+          "label": "Inputs"
+        },
+        {
+          "type": "text",
+          "content": "Multiple Inputs",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "top"
+        }
+      ],
+      "animation_instructions": [
+        "Highlight inputs with animated arrows pointing into neuron",
+        "Display processing bubble around neuron",
+        "Pulsate neuron to indicate processing",
+        "Hold for 2 seconds",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, highlight_inputs, fade_out",
+      "asset_prompts": "Neuron with multiple input arrows, processing bubble"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Weights and signals",
+      "narration": "Each input is multiplied by a weight, which adjusts the importance of that input to the neuron.",
+      "duration": 5,
+      "visual_elements": [
+        "slider",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 0.3,
+          "height": 1,
+          "position": "left",
+          "label": "Input"
+        },
+        {
+          "type": "slider",
+          "color": "#50E3C2",
+          "width": 0.6,
+          "height": 0.1,
+          "position": "adjacent to input",
+          "label": "Weight"
+        },
+        {
+          "type": "arrow",
+          "direction": "from input to neuron",
+          "label": "Signal (Input x Weight)"
+        }
+      ],
+      "animation_instructions": [
+        "Animate sliders adjusting weights",
+        "Show arrows with value multiplications",
+        "Combine signals visually flowing toward neuron",
+        "Hold for 2 seconds",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, animated_multiplication, fade_out",
+      "asset_prompts": "Input sliders, animated arrows showing multiplication"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Activation and output",
+      "narration": "The neuron sums these weighted inputs, applies an activation function, and produces an output signal.",
+      "duration": 5,
+      "visual_elements": [
+        "circle",
+        "graph",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "circle",
+          "color": "#4A90E2",
+          "radius": 0.4,
+          "position": "center",
+          "label": "Summation"
+        },
+        {
+          "type": "graph",
+          "color": "#D0021B",
+          "shape": "sigmoid",
+          "position": "right of summation",
+          "label": "Activation Function"
+        },
+        {
+          "type": "arrow",
+          "direction": "from activation to output",
+          "label": "Output Signal"
+        }
+      ],
+      "animation_instructions": [
+        "Animate signals flowing into summation circle",
+        "Show summing process visually",
+        "Transition to activation function graph, apply curve",
+        "Generate output arrow from activation to next layer",
+        "Hold briefly",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, process_summation_and_activation, fade_out",
+      "asset_prompts": "Summation circle, sigmoid activation graph, output arrow"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Layers of neurons",
+      "narration": "Neurons are organized into layers\u2014input, hidden, and output\u2014allowing complex processing.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "center",
+          "label": "Layered Diagram"
+        },
+        {
+          "type": "arrow",
+          "direction": "forward",
+          "label": "Data Flow"
+        },
+        {
+          "type": "text",
+          "content": "Input | Hidden | Output",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Display input, hidden, and output layers sequentially",
+        "Animate data flowing through layers",
+        "Highlight layer organization",
+        "Hold for 2 seconds",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, flow_data_through_layers, fade_out",
+      "asset_prompts": "Layered neuron diagram with flow arrows"
+    },
+    {
+      "scene_number": 6,
+      "concept": "Training with data",
+      "narration": "Neural networks learn by adjusting weights based on the error between predictions and actual data.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "arrow",
+        "circle"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "center",
+          "label": "Neural Network"
+        },
+        {
+          "type": "circle",
+          "color": "#50E3C2",
+          "radius": 0.4,
+          "position": "above network",
+          "label": "Data Points"
+        },
+        {
+          "type": "arrow",
+          "direction": "from data points to network",
+          "label": "Input Data"
+        }
+      ],
+      "animation_instructions": [
+        "Point data points at network",
+        "Show error indicators (e.g., pulsating error symbols)",
+        "Visualize weight adjustments with animated arrows",
+        "Hold for 2 seconds",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, illustrate_training_process, fade_out",
+      "asset_prompts": "Data points, network with weight adjustment arrows"
+    },
+    {
+      "scene_number": 7,
+      "concept": "Learning process",
+      "narration": "This process, called backpropagation, fine-tunes the network to improve accuracy over time.",
+      "duration": 5,
+      "visual_elements": [
+        "circle",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "circle",
+          "color": "#4A90E2",
+          "radius": 0.4,
+          "label": "Output"
+        },
+        {
+          "type": "arrow",
+          "direction": "backwards from output to earlier layers",
+          "label": "Feedback Loop"
+        },
+        {
+          "type": "rectangle",
+          "color": "#50E3C2",
+          "width": 4,
+          "height": 2,
+          "label": "Weight Adjustment"
+        }
+      ],
+      "animation_instructions": [
+        "Show feedback loop from output back to previous layers",
+        "Visualize weight adjustments dynamically",
+        "Indicate learning and error correction",
+        "Hold for 2 seconds",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, feedback_loop_animation, fade_out",
+      "asset_prompts": "Feedback arrows, weight adjustment visuals"
+    },
+    {
+      "scene_number": 8,
+      "concept": "Real-world applications",
+      "narration": "Once trained, neural networks power applications like image recognition, language translation, and more.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "images",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2.5,
+          "position": "center",
+          "label": "Applications"
+        },
+        {
+          "type": "image",
+          "content": "Facial recognition, translation app, autonomous vehicle",
+          "position": "around rectangle",
+          "size": "small"
+        },
+        {
+          "type": "arrow",
+          "direction": "from applications to neural network overlay",
+          "label": "Powered by Neural Networks"
+        }
+      ],
+      "animation_instructions": [
+        "Show montage of real-world applications",
+        "Overlay neural network graphic on each scene",
+        "Highlight connection to neural networks",
+        "Hold briefly",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, montage, fade_out",
+      "asset_prompts": "Application images with neural network overlays"
+    }
+  ]
+}

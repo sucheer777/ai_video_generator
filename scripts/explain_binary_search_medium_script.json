@@ -1,0 +1,53 @@
+{
+  "topic": "explain binary search",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Brief concept",
+      "narration": "Binary search is an efficient algorithm for finding a target value in a sorted array. It works by repeatedly dividing the search interval in half.",
+      "visual": "An animated graphic showing a sorted array with numbers, highlighting the concept of 'searching' within it."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Initial setup",
+      "narration": "To begin, we need a sorted list and a target value we want to find. Let’s say our list is from 1 to 10, and our target is 7.",
+      "visual": "Display a sorted list from 1 to 10, and highlight the number 7 to indicate the target value."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Finding the middle",
+      "narration": "First, we determine the middle element of the list. For our example, the middle index is 5, which corresponds to the value 6.",
+      "visual": "Highlight the middle index (5) in the list and show the value 6 being highlighted as well."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Comparison",
+      "narration": "We compare the middle value with our target. Since 6 is less than 7, we know the target must be in the right half of the array.",
+      "visual": "Show an arrow pointing to the right half of the array, indicating that we will search there next."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Narrowing down the search",
+      "narration": "Now, we update our search range to include only the right half: 7, 8, 9, and 10.",
+      "visual": "Fade out the left half of the array, keeping only 7, 8, 9, and 10 visible."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Repeat the process",
+      "narration": "Again, we find the new middle, which is 8, and compare it to our target 7. Since 8 is greater, we search the left side.",
+      "visual": "Highlight the new middle index (8) and show the comparison, then point to the left side of the remaining array."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Final search",
+      "narration": "Now, our new search range only includes 7. We find the middle, and it matches our target!",
+      "visual": "Zoom in on the number 7, showing it highlighted as the found target value."
+    },
+    {
+      "scene_number": 8,
+      "concept": "Conclusion",
+      "narration": "In just a few steps, we efficiently found our target using binary search. It’s much faster than checking each element one by one!",
+      "visual": "Display a summary of the binary search steps with a quick recap of the efficiency compared to linear search."
+    }
+  ]
+}

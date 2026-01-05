@@ -1,0 +1,186 @@
+{
+  "topic": "how cnn works",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to CNN",
+      "narration": "A CNN is a type of neural network that helps computers recognize images and patterns. It processes visual data and identifies features that are crucial for understanding what the image represents. This introductory scene sets the stage for how convolutional neural networks operate in the realm of image recognition.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "CNN"
+        },
+        {
+          "type": "text",
+          "content": "A CNN is a neural network for recognizing images.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle with label 'CNN' on the left",
+        "Fade in narration text at center",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animated image of a computer analyzing a picture"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Input Image",
+      "narration": "First, the CNN takes in a picture or visual data. This initial step is crucial as it defines what information the network will process. The input image serves as the foundation upon which all further analysis will be built. The clearer and more detailed the input, the better the CNN can perform its task.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Input Image"
+        },
+        {
+          "type": "text",
+          "content": "The CNN takes in a picture for analysis.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle with label 'Input Image' on the left",
+        "Fade in narration text at center",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "5-10 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Simple photo of a cat being fed into a computer"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Feature Extraction",
+      "narration": "Then, the CNN uses filters to detect important features like edges and shapes. Feature extraction is a critical stage where the network learns to identify various elements in the image. Through different filters, the CNN highlights key characteristics that will assist in classifying the image later.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Feature Extraction"
+        },
+        {
+          "type": "text",
+          "content": "Filters detect edges and shapes in the image.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle with label 'Feature Extraction' on the left",
+        "Fade in narration text at center",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "10-15 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Animation showing filters moving over the image"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Processing Layers",
+      "narration": "These features are processed through multiple layers to understand the image better. Each layer applies different transformations and additional filters to refine the features extracted in the previous steps. This multi-layered approach allows the CNN to build increasingly complex representations of the object being analyzed.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Processing Layers"
+        },
+        {
+          "type": "text",
+          "content": "Features are processed through multiple layers.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle with label 'Processing Layers' on the left",
+        "Fade in narration text at center",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "15-20 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Layers stacking with icons representing processing steps"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Output Result",
+      "narration": "Finally, the CNN identifies what\u2019s in the picture, like 'This is a cat'. The output results from the extensive processing done in previous layers culminate in a classification that informs the user about the content of the image. This final step showcases the effectiveness of CNNs in image recognition tasks.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1.5,
+          "position": "left",
+          "label": "Output Result"
+        },
+        {
+          "type": "text",
+          "content": "'This is a cat.'",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in rectangle with label 'Output Result' on the left",
+        "Fade in narration text at center",
+        "Hold for 3 seconds",
+        "Fade out both elements"
+      ],
+      "timing": "20-25 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Screen showing the label 'Cat' with a checkmark"
+    }
+  ]
+}

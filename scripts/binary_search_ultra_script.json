@@ -1,0 +1,101 @@
+{
+  "topic": "binary search",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to Binary Search",
+      "narration": "Welcome! Today, we will explore binary search—a powerful algorithm for finding elements in sorted arrays.",
+      "visual": "A visual of a sorted array displayed on the screen with an animated title 'Binary Search'."
+    },
+    {
+      "scene_number": 2,
+      "concept": "What is Search?",
+      "narration": "When searching for a specific value in a list, there are different methods. Let's understand how binary search stands out.",
+      "visual": "An infographic showing various searching methods: Linear Search vs. Binary Search."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Linear Search vs. Binary Search",
+      "narration": "Unlike linear search that checks each element one by one, binary search efficiently narrows down the possible locations.",
+      "visual": "Side-by-side comparison of linear search and binary search in action, highlighting their processes."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Pre-requisites for Binary Search",
+      "narration": "Binary search requires a sorted array. Why? Because it splits the array to find the target.",
+      "visual": "A visual representation of an unsorted array being sorted, followed by a sorted version appearing."
+    },
+    {
+      "scene_number": 5,
+      "concept": "How Binary Search Works",
+      "narration": "Binary search begins by comparing the target value to the middle element of the array.",
+      "visual": "Animation showing an array with a marker pointing to the middle element."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Finding the Target",
+      "narration": "If the target is equal to the middle element, we've found our value! If not, we decide which half to continue searching.",
+      "visual": "Visual indication of an equal sign if found; otherwise, arrows indicating left or right halves."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Narrowing Down the Search",
+      "narration": "By eliminating half of the elements from consideration, we significantly reduce the number of comparisons needed.",
+      "visual": "An animation showing the remaining elements halving after each comparison step."
+    },
+    {
+      "scene_number": 8,
+      "concept": "Repeat Process",
+      "narration": "We repeat this process until the target is found or the search space is exhausted.",
+      "visual": "A loop animation illustrating the repeated steps of checking the middle element and narrowing down."
+    },
+    {
+      "scene_number": 9,
+      "concept": "Time Complexity",
+      "narration": "Binary search operates in O(log n) time complexity—much faster than linear search's O(n).",
+      "visual": "A graph comparing the growth rates of O(log n) and O(n) complexity visually."
+    },
+    {
+      "scene_number": 10,
+      "concept": "Space Complexity",
+      "narration": "The space complexity of binary search is O(1) for iterative implementations and O(log n) for recursive ones.",
+      "visual": "A side-by-side comparison chart displaying space complexity metrics."
+    },
+    {
+      "scene_number": 11,
+      "concept": "Binary Search Algorithm (Iterative)",
+      "narration": "Let's look at the binary search algorithm in its iterative form. Start with low and high indices.",
+      "visual": "Code snippet of the iterative binary search algorithm displayed on screen."
+    },
+    {
+      "scene_number": 12,
+      "concept": "Algorithm Explanation",
+      "narration": "Continuously update the low and high indices based on the middle element comparison.",
+      "visual": "Highlighted sections of the code as narration explains each part and its functionality."
+    },
+    {
+      "scene_number": 13,
+      "concept": "Binary Search Algorithm (Recursive)",
+      "narration": "Now, let’s see the recursive approach. It calls itself to search the halves.",
+      "visual": "Code snippet of the recursive binary search algorithm displayed on screen."
+    },
+    {
+      "scene_number": 14,
+      "concept": "Recursive Explanation",
+      "narration": "Each function call reduces the search space until the target is found or the base case is reached.",
+      "visual": "Flowchart showing the recursive calls and how they narrow down the search space."
+    },
+    {
+      "scene_number": 15,
+      "concept": "Applications of Binary Search",
+      "narration": "Binary search is widely used in computer science applications, such as database indexing and searching algorithms.",
+      "visual": "An infographic displaying various applications of binary search in technology and software."
+    },
+    {
+      "scene_number": 16,
+      "concept": "Conclusion",
+      "narration": "In conclusion, binary search is an efficient method for searching through sorted data. Thank you for watching!",
+      "visual": "A closing screen with key takeaways about binary search and a thank you note."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "topic": "how neural networks work",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to neural networks",
+      "narration": "Neural networks are computing systems inspired by the human brain, used for tasks like recognizing images and speech.",
+      "visual": "Animated brain graphic with interconnected nodes, then transitioning to a simplified neural network diagram."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Neurons and inputs",
+      "narration": "Neural networks consist of neurons that receive inputs, process them, and send outputs to the next layer.",
+      "visual": "Close-up of an individual neuron receiving multiple inputs, highlighting input arrows and a processing bubble."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Weights and signals",
+      "narration": "Each input is multiplied by a weight, which adjusts the importance of that input to the neuron.",
+      "visual": "Inputs with weights represented as sliders, with animated arrows showing multiplication leads to a combined signal."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Activation and output",
+      "narration": "The neuron sums these weighted inputs, applies an activation function, and produces an output signal.",
+      "visual": "Summation circle, followed by an activation function graph (like sigmoid), then output arrow."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Layers of neurons",
+      "narration": "Neurons are organized into layers—input, hidden, and output—allowing complex processing.",
+      "visual": "Layered diagram showing input layer, multiple hidden layers, and output layer, with data flowing through."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Training with data",
+      "narration": "Neural networks learn by adjusting weights based on the error between predictions and actual data.",
+      "visual": "Data points and a network, showing weight adjustments with arrows and error correction indicators."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Learning process",
+      "narration": "This process, called backpropagation, fine-tunes the network to improve accuracy over time.",
+      "visual": "Animation of feedback loop from output back to earlier layers, indicating weight adjustments."
+    },
+    {
+      "scene_number": 8,
+      "concept": "Real-world applications",
+      "narration": "Once trained, neural networks power applications like image recognition, language translation, and more.",
+      "visual": "Montage of applications: facial recognition, language apps, autonomous vehicles, with neural network overlay."
+    }
+  ]
+}

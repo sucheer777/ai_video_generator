@@ -1,0 +1,35 @@
+{
+  "topic": "how udp works",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to UDP",
+      "narration": "UDP is a simple way to send data quickly over the internet without checking for errors.",
+      "visual": "Animation of a computer sending a packet labeled 'UDP Data' to another computer"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Packet structure",
+      "narration": "UDP packets contain basic info like source, destination, and data, but no error checking.",
+      "visual": "Close-up of a UDP packet showing small labeled sections: source port, destination port, data"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Sending process",
+      "narration": "The sender sends packets quickly, without waiting for acknowledgment or error checking.",
+      "visual": "Animation of multiple UDP packets flying from sender to receiver rapidly"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Receiving process",
+      "narration": "The receiver gets the packets, but there is no guarantee they arrive in order or are error-free.",
+      "visual": "Receiver computer receiving packets, some overlapping or out of order"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Usage of UDP",
+      "narration": "UDP is used for real-time apps like video streaming where speed is more important than perfect accuracy.",
+      "visual": "Icons of live video streaming, gaming, and chat apps relying on UDP"
+    }
+  ]
+}

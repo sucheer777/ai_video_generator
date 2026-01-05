@@ -1,0 +1,577 @@
+{
+  "topic": "HTTP vs HTTPS",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to HTTP and HTTPS",
+      "narration": "In today's digital world, understanding the difference between HTTP and HTTPS is essential for online security.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1.5,
+          "position": "left",
+          "label": "HTTP"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1.5,
+          "position": "right",
+          "label": "HTTPS"
+        },
+        {
+          "type": "text",
+          "content": "Introduction to HTTP and HTTPS",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "arrow",
+          "start_position": "left",
+          "end_position": "right",
+          "label": "Comparison"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in the title text at center",
+        "Show HTTP and HTTPS rectangles sliding from left and right respectively",
+        "Draw arrow from HTTP to HTTPS with label 'Comparison'",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Clean split-screen with 'HTTP' and 'HTTPS' labels, lock icon fading in for HTTPS"
+    },
+    {
+      "scene_number": 2,
+      "concept": "What is HTTP?",
+      "narration": "HTTP stands for Hypertext Transfer Protocol. It\u2019s the protocol used for transferring data over the web.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "top",
+          "label": "Browser"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "bottom",
+          "label": "Server (HTTP)"
+        },
+        {
+          "type": "text",
+          "content": "HTTP stands for Hypertext Transfer Protocol. It\u2019s the protocol used for transferring data over the web.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "arrow",
+          "start_position": "top",
+          "end_position": "bottom",
+          "label": "Request & Response"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in browser and server rectangles from top and bottom",
+        " animate data packets moving between them with arrows",
+        "highlight 'HTTP' label",
+        "Hold for 3 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "5-10 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Flowchart style with animated request-response arrows"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Security in HTTP",
+      "narration": "However, HTTP does not encrypt data, making it vulnerable to interception and attacks.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow",
+        "icon"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "left",
+          "label": "User"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "right",
+          "label": "Website"
+        },
+        {
+          "type": "icon",
+          "icon_type": "magnifying_glass",
+          "color": "#D0021B",
+          "position": "between",
+          "label": "Hacker Interception"
+        },
+        {
+          "type": "text",
+          "content": "HTTP does not encrypt data, making it vulnerable to interception and attacks.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in user and website rectangles",
+        "Animate hacker with magnifying glass intercepting data in the middle",
+        "Show unencrypted data traveling",
+        "Highlight vulnerability message",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "10-15 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Flowchart showing interception with hacker icon and unencrypted packets"
+    },
+    {
+      "scene_number": 4,
+      "concept": "What is HTTPS?",
+      "narration": "HTTPS stands for Hypertext Transfer Protocol Secure. It's HTTP with an added layer of security.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "icon"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1,
+          "position": "center",
+          "label": "HTTPS"
+        },
+        {
+          "type": "icon",
+          "icon_type": "shield",
+          "color": "#50E3C2",
+          "position": "top",
+          "label": "Security"
+        },
+        {
+          "type": "text",
+          "content": "The term 'HTTPS' appears prominently with a glowing shield icon, symbolizing security.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in HTTPS rectangle at center",
+        "Glow effect on shield icon to indicate security",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "15-20 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Bright, glowing shield with 'HTTPS' label"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Encryption in HTTPS",
+      "narration": "HTTPS uses encryption protocols such as SSL or TLS to secure data between the user and the server.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "icon"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "left",
+          "label": "User"
+        },
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 2,
+          "height": 1,
+          "position": "right",
+          "label": "Server"
+        },
+        {
+          "type": "icon",
+          "icon_type": "padlock",
+          "color": "#F5A623",
+          "position": "center",
+          "label": "Encryption"
+        },
+        {
+          "type": "text",
+          "content": "HTTPS uses encryption protocols such as SSL or TLS to secure data between the user and the server.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in user and server rectangles",
+        "Animate padlock locking data packets between them",
+        "Show encryption effect",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "20-25 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Padslock icon locking data packets, secure connection visualization"
+    },
+    {
+      "scene_number": 6,
+      "concept": "Benefits of HTTPS",
+      "narration": "Using HTTPS ensures data integrity, confidentiality, and authentication, protecting users' sensitive information.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "checkbox"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1,
+          "position": "center",
+          "label": "Benefits"
+        },
+        {
+          "type": "text",
+          "content": "Integrity, Confidentiality, Authentication",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        },
+        {
+          "type": "checkbox",
+          "label": "Integrity",
+          "checked": true,
+          "color": "#7ED321",
+          "position": "left"
+        },
+        {
+          "type": "checkbox",
+          "label": "Confidentiality",
+          "checked": true,
+          "color": "#7ED321",
+          "position": "center"
+        },
+        {
+          "type": "checkbox",
+          "label": "Authentication",
+          "checked": true,
+          "color": "#7ED321",
+          "position": "right"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in benefits box",
+        "Check off 'Integrity', 'Confidentiality', and 'Authentication' sequentially",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "25-30 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Checklist with ticks appearing for each benefit"
+    },
+    {
+      "scene_number": 7,
+      "concept": "Identifying HTTPS websites",
+      "narration": "You can identify HTTPS websites by looking for a padlock icon in your browser\u2019s address bar.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "icon"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1,
+          "position": "center",
+          "label": "Address Bar"
+        },
+        {
+          "type": "icon",
+          "icon_type": "padlock",
+          "color": "#50E3C2",
+          "position": "right",
+          "label": "Padlock Icon"
+        },
+        {
+          "type": "text",
+          "content": "You can identify HTTPS websites by looking for a padlock icon in your browser\u2019s address bar.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in address bar with URL starting with 'https://' and padlock icon",
+        "Highlight the padlock icon",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "30-35 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Zoomed-in address bar showing HTTPS with padlock icon"
+    },
+    {
+      "scene_number": 8,
+      "concept": "The role of Certificates",
+      "narration": "HTTPS relies on SSL/TLS certificates issued by trusted Certificate Authorities to establish secure connections.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "icon"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 3,
+          "height": 1.5,
+          "position": "center",
+          "label": "Certificate"
+        },
+        {
+          "type": "icon",
+          "icon_type": "stamp",
+          "color": "#F8E71C",
+          "position": "top",
+          "label": "Authority"
+        },
+        {
+          "type": "text",
+          "content": "HTTPS relies on SSL/TLS certificates issued by trusted Certificate Authorities to establish secure connections.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in certificate graphic with stamp of approval",
+        "Animate certificate being issued from authority to website",
+        "Draw arrow to show trust establishment",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "35-40 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Certificate document with CA stamp being handed over"
+    },
+    {
+      "scene_number": 9,
+      "concept": "SEO Benefits of HTTPS",
+      "narration": "Search engines favor HTTPS websites, which can lead to better rankings and visibility.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1,
+          "position": "center",
+          "label": "Search Results"
+        },
+        {
+          "type": "arrow",
+          "start_position": "bottom",
+          "end_position": "top",
+          "label": "Ranking Boost"
+        },
+        {
+          "type": "text",
+          "content": "Search engines favor HTTPS websites, which can lead to better rankings and visibility.",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Show search results page with HTTPS sites highlighted",
+        "Arrows pointing upward indicating higher ranking",
+        "Highlight HTTPS sites",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "40-45 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Search engine results with HTTPS sites emphasized and upward arrows"
+    },
+    {
+      "scene_number": 10,
+      "concept": "Transitioning to HTTPS",
+      "narration": "Website owners should transition from HTTP to HTTPS to enhance security and user trust.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "flowchart"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1,
+          "position": "top",
+          "label": "Steps to Transition"
+        },
+        {
+          "type": "text",
+          "content": "Obtain a Certificate, Update Links, Redirect HTTP to HTTPS",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "center"
+        },
+        {
+          "type": "arrow",
+          "start_position": "top",
+          "end_position": "bottom",
+          "label": ""
+        }
+      ],
+      "animation_instructions": [
+        "Draw flowchart of steps: Obtain Certificate -> Update Links -> Redirect",
+        "Animate each step appearing sequentially",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "45-50 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Flowchart showing transition steps with arrows"
+    },
+    {
+      "scene_number": 11,
+      "concept": "Common Myths",
+      "narration": "Many believe HTTPS is only for ecommerce sites; however, all sites can benefit from this level of security.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "graphic"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 1,
+          "position": "center",
+          "label": "Myth vs Fact"
+        },
+        {
+          "type": "text",
+          "content": "HTTPS benefits all website types, not just ecommerce!",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Show myth-busting graphic with 'Myth' crossed out and 'Fact' highlighted",
+        "Display examples of different sites",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "50-55 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Myth vs Fact graphic emphasizing universal HTTPS benefits"
+    },
+    {
+      "scene_number": 12,
+      "concept": "Conclusion",
+      "narration": "In summary, HTTPS is vital for a secure web experience. Always look for that padlock!",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "images"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 4,
+          "height": 2,
+          "position": "center",
+          "label": "Final Web Pages"
+        },
+        {
+          "type": "icon",
+          "icon_type": "padlock",
+          "color": "#50E3C2",
+          "position": "top",
+          "label": "HTTPS Padlock"
+        },
+        {
+          "type": "text",
+          "content": "In summary, HTTPS is vital for a secure web experience. Always look for that padlock!",
+          "font_size": 24,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in various web pages with HTTPS padlock icons",
+        "Zoom in on padlock icons to emphasize security",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "55-60 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Multiple web page previews with HTTPS padlock icons"
+    }
+  ]
+}

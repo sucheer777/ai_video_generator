@@ -1,0 +1,328 @@
+{
+  "topic": "Binary Tree Traversal",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to Binary Trees",
+      "narration": "Welcome! Today, we will explore binary tree traversal, a fundamental concept in computer science. We'll start with an animated diagram of a binary tree with nodes labeled A, B, C, etc., gradually appearing on the screen to illustrate the basic structure.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 4,
+          "position": "center",
+          "label": "Binary Tree Diagram"
+        },
+        {
+          "type": "text",
+          "content": "Introduction to Binary Trees",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "top_center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top center",
+        "Sequentially animate nodes labeled A, B, C, etc., appearing gradually",
+        "Draw connecting lines between nodes",
+        "Pause for emphasis",
+        "Fade out"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, appear_nodes, fade_out",
+      "asset_prompts": "Animated binary tree diagram with nodes labeled A, B, C, etc., appearing gradually"
+    },
+    {
+      "scene_number": 2,
+      "concept": "What is Traversal?",
+      "narration": "Traversal is the process of visiting each node in a binary tree exactly once. To illustrate this, an animated cursor will move through the binary tree, highlighting each node as it\u2019s visited to demonstrate the sequence of traversal.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 4,
+          "position": "center",
+          "label": "Binary Tree with Traversal Path"
+        },
+        {
+          "type": "text",
+          "content": "What is Traversal?",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "top_center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at top center",
+        "Animate a cursor icon moving along the nodes in traversal order",
+        "Highlight each node with a glow or color change as visited",
+        "Pause briefly on each node",
+        "Fade out"
+      ],
+      "timing": "5-10 seconds",
+      "transitions": "fade_in, move_cursor, highlight_nodes, fade_out",
+      "asset_prompts": "Animated cursor moving through binary tree, highlighting each node"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Types of Traversal",
+      "narration": "There are three main types of binary tree traversal: In-order, Pre-order, and Post-order. A split-screen will appear showing each traversal type with simple graphics indicating the order in which nodes are visited.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 8,
+          "height": 4,
+          "position": "center",
+          "label": "Split-screen layout"
+        },
+        {
+          "type": "text",
+          "content": "Types of Traversal",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "top_center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in split-screen with three sections",
+        "Display labels: In-order, Pre-order, Post-order",
+        "Show simple flow arrows for each type demonstrating the node visit sequence",
+        "Hold briefly to compare",
+        "Fade out"
+      ],
+      "timing": "10-16 seconds",
+      "transitions": "fade_in, display_traversals, fade_out",
+      "asset_prompts": "Split-screen with diagrams representing In-order, Pre-order, and Post-order traversals"
+    },
+    {
+      "scene_number": 4,
+      "concept": "In-order Traversal",
+      "narration": "In an in-order traversal, we visit the left subtree, the root, then the right subtree. The animation will demonstrate this process on a binary tree with arrows and labels indicating the order of visit to help understand the sequence.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 4,
+          "position": "center",
+          "label": "Binary Tree In-order"
+        },
+        {
+          "type": "text",
+          "content": "In-order Traversal",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "top_center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text",
+        "Animate arrows showing visiting order: left subtree, root, right subtree",
+        "Highlight nodes in sequence with labels",
+        "Show arrows pointing in the order of traversal",
+        "Pause to emphasize the sequence",
+        "Fade out"
+      ],
+      "timing": "16-22 seconds",
+      "transitions": "fade_in, animate_traversal, fade_out",
+      "asset_prompts": "Binary tree with arrows and labels demonstrating in-order traversal"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Pre-order Traversal",
+      "narration": "In pre-order traversal, we start with the root, then visit the left subtree followed by the right subtree. The animation emphasizes this path with distinct colors, showing the sequence of nodes visited during pre-order traversal.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 4,
+          "position": "center",
+          "label": "Binary Tree Pre-order"
+        },
+        {
+          "type": "text",
+          "content": "Pre-order Traversal",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "top_center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text",
+        "Animate traversal path from root to left, then right",
+        "Highlight nodes sequentially with distinct colors",
+        "Use arrows to indicate movement",
+        "Hold on each node briefly",
+        "Fade out"
+      ],
+      "timing": "22-28 seconds",
+      "transitions": "fade_in, animate_path, fade_out",
+      "asset_prompts": "Traversal path highlighting root, left, right with distinct colors"
+    },
+    {
+      "scene_number": 6,
+      "concept": "Post-order Traversal",
+      "narration": "Post-order traversal visits the left subtree, then the right subtree, and finally the root. The animation will demonstrate this visiting order with arrows and a unique color scheme to distinguish it from previous scenes.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 4,
+          "position": "center",
+          "label": "Binary Tree Post-order"
+        },
+        {
+          "type": "text",
+          "content": "Post-order Traversal",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "top_center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text",
+        "Animate traversal from left subtree to right subtree, then root",
+        "Highlight nodes with arrows and different color scheme",
+        "Illustrate sequence with labels and pauses",
+        "Fade out"
+      ],
+      "timing": "28-34 seconds",
+      "transitions": "fade_in, animate_traversal, fade_out",
+      "asset_prompts": "Binary tree with arrows and labels for post-order sequence in a distinct color"
+    },
+    {
+      "scene_number": 7,
+      "concept": "Applications of Traversal",
+      "narration": "Binary tree traversal is crucial in many applications like expression evaluation, file systems, and hierarchical data representation. Icons representing these applications will appear around the tree to illustrate real-world uses.",
+      "duration": 6,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "icon"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 7,
+          "height": 4,
+          "position": "center",
+          "label": "Applications"
+        },
+        {
+          "type": "text",
+          "content": "Applications of Traversal",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "top_center"
+        },
+        {
+          "type": "icon",
+          "name": "calculator",
+          "position": "left",
+          "label": "Expression Evaluation"
+        },
+        {
+          "type": "icon",
+          "name": "folder",
+          "position": "top_right",
+          "label": "File Systems"
+        },
+        {
+          "type": "icon",
+          "name": "chart",
+          "position": "bottom_right",
+          "label": "Organizational Charts"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in applications title",
+        "Animate icons appearing around the central application label",
+        "Connect icons with lines to demonstrate relationships",
+        "Hold for emphasis",
+        "Fade out"
+      ],
+      "timing": "34-40 seconds",
+      "transitions": "fade_in, animate_icons, fade_out",
+      "asset_prompts": "Icons of calculator, folder, chart appearing around the application label"
+    },
+    {
+      "scene_number": 8,
+      "concept": "Conclusion",
+      "narration": "Understanding binary tree traversal helps us efficiently process data structures. Thank you for watching! The final scene will recap the three traversal types with the binary tree in the center, fading out to a 'Thank You' message.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 6,
+          "height": 4,
+          "position": "center",
+          "label": "Recap of Traversals"
+        },
+        {
+          "type": "text",
+          "content": "Thank You!",
+          "font_size": 48,
+          "color": "#FFFFFF",
+          "position": "bottom_center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in central binary tree with all traversal types highlighted",
+        "Fade out with a gradual fade to the 'Thank You' message",
+        "Add a subtle background fade transition"
+      ],
+      "timing": "40-45 seconds",
+      "transitions": "fade_in, highlight_all, fade_out",
+      "asset_prompts": "A central binary tree diagram with traversal types highlighted and a 'Thank You' message at the end"
+    }
+  ]
+}

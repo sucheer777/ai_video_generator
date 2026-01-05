@@ -1,0 +1,304 @@
+{
+  "topic": "explain binary search",
+  "style_profile": "2D explainer + flowchart animation",
+  "storyboard": [
+    {
+      "scene_number": 1,
+      "concept": "Brief concept",
+      "narration": "Binary search is an efficient algorithm for finding a target value in a sorted array. It works by repeatedly dividing the search interval in half. This method significantly reduces the number of comparisons needed to find an element compared to a linear search.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 10,
+          "height": 1,
+          "position": "center",
+          "label": "Sorted Array"
+        },
+        {
+          "type": "text",
+          "content": "Binary Search Explained",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in title text at center",
+        "Hold for 3 seconds",
+        "Fade out title text",
+        "Slide in sorted array from left",
+        "Highlight the array elements briefly"
+      ],
+      "timing": "0-5 seconds",
+      "transitions": "fade_in, fade_out, slide_in",
+      "asset_prompts": "Clean background with a simple design"
+    },
+    {
+      "scene_number": 2,
+      "concept": "Initial setup",
+      "narration": "To begin, we need a sorted list and a target value we want to find. Let\u2019s say our list is from 1 to 10, and our target is 7. This setup is essential as it defines the parameters of our search process.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 10,
+          "height": 1,
+          "position": "center",
+          "label": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+        },
+        {
+          "type": "text",
+          "content": "Target Value: 7",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "bottom"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in sorted list from top",
+        "Highlight number 7 in list",
+        "Fade out list after 3 seconds"
+      ],
+      "timing": "5-10 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Clear view of numbers with highlighted target"
+    },
+    {
+      "scene_number": 3,
+      "concept": "Finding the middle",
+      "narration": "First, we determine the middle element of the list. For our example, the middle index is 5, which corresponds to the value 6. This step is crucial as it guides our next comparison.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 10,
+          "height": 1,
+          "position": "center",
+          "label": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+        },
+        {
+          "type": "text",
+          "content": "Middle Index: 5, Value: 6",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "arrow",
+          "color": "#FFFFFF",
+          "direction": "down",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in sorted list",
+        "Highlight index 5 and value 6",
+        "Draw arrow pointing from index 5 to value 6",
+        "Hold for 2 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "10-15 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "List showing index and value clearly"
+    },
+    {
+      "scene_number": 4,
+      "concept": "Comparison",
+      "narration": "We compare the middle value with our target. Since 6 is less than 7, we know the target must be in the right half of the array. This logical deduction allows us to reduce our search space effectively.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 10,
+          "height": 1,
+          "position": "center",
+          "label": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+        },
+        {
+          "type": "text",
+          "content": "Comparing: 6 < 7",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "arrow",
+          "color": "#FF0000",
+          "direction": "right",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in sorted list",
+        "Display comparison statement in text",
+        "Animate arrow pointing to right half of array",
+        "Hold for 2 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "15-20 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Clear visual of comparison with arrows"
+    },
+    {
+      "scene_number": 5,
+      "concept": "Narrowing down the search",
+      "narration": "Now, we update our search range to include only the right half: 7, 8, 9, and 10. This focused approach enhances efficiency as we discard unnecessary elements.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 10,
+          "height": 1,
+          "position": "center",
+          "label": "7, 8, 9, 10"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in remaining elements (7, 8, 9, 10)",
+        "Fade out all previous elements",
+        "Hold for 3 seconds"
+      ],
+      "timing": "20-25 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Display remaining numbers clearly"
+    },
+    {
+      "scene_number": 6,
+      "concept": "Repeat the process",
+      "narration": "Again, we find the new middle, which is 8, and compare it to our target 7. Since 8 is greater, we search the left side. This iterative process is key to the binary search method.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text",
+        "arrow"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 10,
+          "height": 1,
+          "position": "center",
+          "label": "7, 8, 9, 10"
+        },
+        {
+          "type": "text",
+          "content": "Middle Index: 2, Value: 8",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "top"
+        },
+        {
+          "type": "arrow",
+          "color": "#FF0000",
+          "direction": "left",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in remaining elements",
+        "Highlight index 2 and value 8",
+        "Display comparison statement",
+        "Animate arrow pointing to the left side of array",
+        "Hold for 2 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "25-30 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Show remaining elements with clear highlights"
+    },
+    {
+      "scene_number": 7,
+      "concept": "Final search",
+      "narration": "Now, our new search range only includes 7. We find the middle, and it matches our target! This illustrates the power of binary search in quickly honing in on the desired element.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 10,
+          "height": 1,
+          "position": "center",
+          "label": "7"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in number 7 only",
+        "Highlight number 7",
+        "Hold for 3 seconds",
+        "Fade out"
+      ],
+      "timing": "30-35 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Focus solely on the target number"
+    },
+    {
+      "scene_number": 8,
+      "concept": "Conclusion",
+      "narration": "In just a few steps, we efficiently found our target using binary search. It\u2019s much faster than checking each element one by one! This efficiency is what makes binary search a favored method for searching in computer science.",
+      "duration": 5,
+      "visual_elements": [
+        "rectangle",
+        "text"
+      ],
+      "element_list": [
+        {
+          "type": "rectangle",
+          "color": "#4A90E2",
+          "width": 10,
+          "height": 2,
+          "position": "center",
+          "label": "Binary Search vs Linear Search"
+        },
+        {
+          "type": "text",
+          "content": "Much Faster!",
+          "font_size": 36,
+          "color": "#FFFFFF",
+          "position": "center"
+        }
+      ],
+      "animation_instructions": [
+        "Fade in conclusion rectangle",
+        "Display comparison statement",
+        "Hold for 2 seconds",
+        "Fade out all elements"
+      ],
+      "timing": "35-40 seconds",
+      "transitions": "fade_in, fade_out",
+      "asset_prompts": "Summary visuals contrasting search methods"
+    }
+  ]
+}

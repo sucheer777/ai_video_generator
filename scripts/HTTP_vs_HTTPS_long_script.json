@@ -1,0 +1,77 @@
+{
+  "topic": "HTTP vs HTTPS",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Introduction to HTTP and HTTPS",
+      "narration": "In today's digital world, understanding the difference between HTTP and HTTPS is essential for online security.",
+      "visual": "A split-screen showing the terms 'HTTP' on one side and 'HTTPS' on the other, with a lock icon slowly appearing next to HTTPS."
+    },
+    {
+      "scene_number": 2,
+      "concept": "What is HTTP?",
+      "narration": "HTTP stands for Hypertext Transfer Protocol. It’s the protocol used for transferring data over the web.",
+      "visual": "An animated diagram showing a browser sending a request to a server labeled 'HTTP'. Data packets being shown moving back and forth."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Security in HTTP",
+      "narration": "However, HTTP does not encrypt data, making it vulnerable to interception and attacks.",
+      "visual": "An animation of a hacker with a magnifying glass intercepting data between a user and a website, showcasing unencrypted information."
+    },
+    {
+      "scene_number": 4,
+      "concept": "What is HTTPS?",
+      "narration": "HTTPS stands for Hypertext Transfer Protocol Secure. It's HTTP with an added layer of security.",
+      "visual": "The term 'HTTPS' appears prominently with a glowing shield icon, symbolizing security."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Encryption in HTTPS",
+      "narration": "HTTPS uses encryption protocols such as SSL or TLS to secure data between the user and the server.",
+      "visual": "An animation demonstrating a padlock locking data packets, indicating that they are encrypted during transmission."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Benefits of HTTPS",
+      "narration": "Using HTTPS ensures data integrity, confidentiality, and authentication, protecting users' sensitive information.",
+      "visual": "A checklist appears with the words 'Integrity', 'Confidentiality', and 'Authentication' being checked off as they are mentioned."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Identifying HTTPS websites",
+      "narration": "You can identify HTTPS websites by looking for a padlock icon in your browser’s address bar.",
+      "visual": "A close-up view of a browser's address bar with a padlock icon and the URL beginning with 'https://'."
+    },
+    {
+      "scene_number": 8,
+      "concept": "The role of Certificates",
+      "narration": "HTTPS relies on SSL/TLS certificates issued by trusted Certificate Authorities to establish secure connections.",
+      "visual": "Animation of a certificate being issued from a Certificate Authority to a website, depicted with a stamp of approval."
+    },
+    {
+      "scene_number": 9,
+      "concept": "SEO Benefits of HTTPS",
+      "narration": "Search engines favor HTTPS websites, which can lead to better rankings and visibility.",
+      "visual": "A search engine results page with HTTPS sites highlighted and arrows pointing upward, indicating improved ranking."
+    },
+    {
+      "scene_number": 10,
+      "concept": "Transitioning to HTTPS",
+      "narration": "Website owners should transition from HTTP to HTTPS to enhance security and user trust.",
+      "visual": "A timeline visual showing steps: 'Obtain a Certificate', 'Update Links', 'Redirect HTTP to HTTPS'."
+    },
+    {
+      "scene_number": 11,
+      "concept": "Common Myths",
+      "narration": "Many believe HTTPS is only for ecommerce sites; however, all sites can benefit from this level of security.",
+      "visual": "A myth-busting graphic with a 'Myth vs Fact' comparison, emphasizing that HTTPS is for all types of websites."
+    },
+    {
+      "scene_number": 12,
+      "concept": "Conclusion",
+      "narration": "In summary, HTTPS is vital for a secure web experience. Always look for that padlock!",
+      "visual": "A final shot of various web pages displaying the HTTPS padlock, with a reassuring voiceover encouraging viewers to prioritize security."
+    }
+  ]
+}

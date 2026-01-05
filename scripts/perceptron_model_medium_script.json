@@ -1,0 +1,53 @@
+{
+  "topic": "perceptron model",
+  "scenes": [
+    {
+      "scene_number": 1,
+      "concept": "Brief concept",
+      "narration": "The perceptron is the simplest type of artificial neural network, mimicking the way human neurons process information.",
+      "visual": "An animated brain with neural connections lighting up as the narration begins."
+    },
+    {
+      "scene_number": 2,
+      "concept": "Structure of a Perceptron",
+      "narration": "A perceptron consists of input nodes, weights, a bias, and an activation function. Let's break it down.",
+      "visual": "A labeled diagram of a perceptron showing input nodes, weights, bias, and activation function with arrows indicating flow."
+    },
+    {
+      "scene_number": 3,
+      "concept": "Inputs and Weights",
+      "narration": "Each input node represents a feature of the data, and weights determine the importance of each feature.",
+      "visual": "Close-up of input nodes with numbers representing different features and lines connecting to weights being adjusted."
+    },
+    {
+      "scene_number": 4,
+      "concept": "Bias",
+      "narration": "The bias allows the model to shift the decision boundary, improving classification accuracy.",
+      "visual": "Illustration showing a decision boundary moving with and without bias in a 2D plot."
+    },
+    {
+      "scene_number": 5,
+      "concept": "Activation Function",
+      "narration": "The activation function processes weighted inputs and determines the output of the perceptron.",
+      "visual": "Graphical representation of various activation functions like step, sigmoid, and ReLU with corresponding output illustrations."
+    },
+    {
+      "scene_number": 6,
+      "concept": "Learning Process",
+      "narration": "During training, the perceptron adjusts weights based on errors using the perceptron learning rule.",
+      "visual": "Animation showing a perceptron adjusting weights over several iterations, with arrows illustrating the direction of change."
+    },
+    {
+      "scene_number": 7,
+      "concept": "Applications",
+      "narration": "Perceptrons can be used for binary classification tasks, such as spam detection or image recognition.",
+      "visual": "Series of quick clips showing applications like email inboxes, photo filters, and facial recognition systems."
+    },
+    {
+      "scene_number": 8,
+      "concept": "Limitations",
+      "narration": "However, perceptrons are limited to linearly separable data, prompting the development of more complex networks.",
+      "visual": "Visual comparison of linearly separable vs. non-linearly separable datasets, highlighting the limitations of a single perceptron."
+    }
+  ]
+}

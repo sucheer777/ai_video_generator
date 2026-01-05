@@ -194,3 +194,59 @@ Either copy the entire project folder or clone from your repository:
 ```bash
 git clone <your-repo-url> video-ai-system
 cd video-ai-system
+
+
+
+2. Create and Activate a Virtual Environment
+
+python -m venv .venv
+
+# Windows
+.venv\Scripts\activate
+
+# macOS / Linux
+source .venv/bin/activate
+
+3. Install Dependencies
+If you already have requirements.txt from your working machine:
+
+pip install -r requirements.txt
+
+
+ffmpeg -version
+
+
+
+How to Run the Pipeline (Step-by-Step)
+python main_pipeline.py
+
+
+You will see an interactive CLI like:
+
+Enter Topic
+
+Example inputs:
+
+how Perceptron Model
+
+How Neural Networks Work
+
+How Rockets Work
+
+The topic string is used:
+
+Select Video Length
+
+The program asks you to choose length:
+
+1 – Short (30–40 seconds)
+
+2 – Medium (60–90 seconds)
+
+3 – Long (2–3 minutes)
+
+4 – Ultra (around 4 minutes
+
+Open the output/ folder.
+
+Play the generated <topic>_FINAL.mp4 file with any video player.
